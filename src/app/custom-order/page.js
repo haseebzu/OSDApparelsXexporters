@@ -8,7 +8,7 @@ import { buildBreadcrumbSchema, createMetadata } from "@/lib/metadata";
 export const metadata = createMetadata({
   title: "Private Label Clothing Manufacturer | OSD Apparels OEM",
   description:
-    "Build your collection with OSD Apparels, a private label clothing manufacturer in Pakistan. Share a tech pack, reference garment, drawing, or photo for sampling, custom labels, packaging, and quoted shipping arrangements.",
+    "Private label clothing manufacturer in Pakistan. Send a tech pack, reference garment or photo for sampling, custom labels, packaging and a shipping quote.",
   path: "/custom-order",
   keywords: [
     "private label clothing manufacturer",

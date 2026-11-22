@@ -9,7 +9,7 @@ export const metadata = createMetadata({
   title: "Sustainable Apparel Manufacturing Pakistan | OSD Apparels",
   path: "/sustainability",
   description:
-    "Explore OSD Apparels approach to sustainable apparel manufacturing in Pakistan, with material considerations, production practices, and documentation for buyer review.",
+    "How OSD Apparels approaches sustainable apparel manufacturing in Pakistan: material options, production practices and documentation for buyer review.",
   keywords: [
     "sustainable clothing manufacturer Pakistan",
     "ethical garment manufacturer Pakistan",

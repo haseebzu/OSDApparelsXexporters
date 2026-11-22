@@ -12,7 +12,7 @@ const familySlug = "mens";
 export const metadata = createMetadata({
   title: "Menswear Manufacturer in Pakistan | OSD Apparels OEM",
   description:
-    "Explore menswear manufacturing with OSD Apparels in Pakistan, including custom hoodies, t-shirts, jackets, denim, activewear, and co-ord sets for private label brands.",
+    "Menswear manufacturer in Pakistan: custom hoodies, t-shirts, jackets, denim, activewear and co-ord sets for private label brands.",
   path: "/products/mens",
   keywords: [
     "men's clothing manufacturer Pakistan",

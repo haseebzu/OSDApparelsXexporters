@@ -8,7 +8,7 @@ import { createMetadata, buildBreadcrumbSchema, brand } from "@/lib/metadata";
 export const metadata = createMetadata({
   title: "Apparel Manufacturing & Private Label Blog | OSD",
   description:
-    "Read OSD Apparels guides to apparel manufacturing in Pakistan, private label clothing for startups, menswear trends, and kidswear manufacturing for global brands.",
+    "Guides on apparel manufacturing in Pakistan, private label clothing for startups, menswear trends and kidswear production for global brands.",
   path: "/blog",
   keywords: [
     "garment manufacturing blog",
