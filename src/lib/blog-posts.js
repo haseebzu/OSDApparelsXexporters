@@ -1,7 +1,25 @@
+import { cache } from "react";
+import { createClient } from "@supabase/supabase-js";
 import { notFound } from "next/navigation";
 import { blogPosts as fallbackBlogPosts } from "@/data/site";
-import { getSupabaseAdminClient, isSupabaseConfigured } from "@/lib/supabase";
 import { isRetiredBlogSlug } from "@/lib/retired-blog-routes";
+
+let cachedPublicClient;
+
+function getPublicBlogClient() {
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+
+  if (!url || !key) return null;
+
+  if (!cachedPublicClient) {
+    cachedPublicClient = createClient(url, key, {
+      auth: { autoRefreshToken: false, persistSession: false },
+    });
+  }
+
+  return cachedPublicClient;
+}
 
 function normalizeContent(value) {
   if (Array.isArray(value)) {
@@ -28,10 +46,11 @@ function mapStaticPost(post) {
   };
 }
 
-export async function getPublishedBlogPosts() {
-  if (isSupabaseConfigured()) {
+export const getPublishedBlogPosts = cache(async function getPublishedBlogPosts() {
+  const supabase = getPublicBlogClient();
+
+  if (supabase) {
     try {
-      const supabase = getSupabaseAdminClient();
       const { data, error } = await supabase
         .from("blog_posts")
         .select("*")
@@ -52,7 +71,7 @@ export async function getPublishedBlogPosts() {
   }
 
   return fallbackBlogPosts.map(mapStaticPost).filter((post) => !isRetiredBlogSlug(post.slug));
-}
+});
 
 export async function getPublishedBlogPostBySlug(slug) {
   const posts = await getPublishedBlogPosts();

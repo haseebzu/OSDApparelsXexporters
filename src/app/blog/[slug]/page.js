@@ -6,7 +6,8 @@ import { brand, buildBreadcrumbSchema, createMetadata, toAbsoluteUrl } from "@/l
 
 import { getBlogSeo, toIsoDate } from "@/lib/blog-seo";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
+export const dynamicParams = true;
 
 export async function generateStaticParams() {
   const posts = await getPublishedBlogPosts();

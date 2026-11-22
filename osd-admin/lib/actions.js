@@ -65,7 +65,7 @@ async function uploadCoverImage(file) {
 async function revalidateBlogPaths(slugs = []) {
   const cleanSlugs = Array.from(new Set(slugs.filter(Boolean)));
   await requestPublicRevalidation({
-    paths: ["/blog", ...cleanSlugs.map((slug) => `/blog/${slug}`)],
+    paths: ["/blog", "/sitemap.xml", ...cleanSlugs.map((slug) => `/blog/${slug}`)],
     tags: ["blog-posts", ...cleanSlugs.map((slug) => `blog-post:${slug}`)],
   });
 }
