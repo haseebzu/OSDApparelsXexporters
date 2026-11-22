@@ -60,10 +60,13 @@ export function Footer() {
           <div className="footer-links">
             <Link href="/products">All Products</Link>
             <Link href="/products/kids">Kids Apparel</Link>
+            <Link href="/products/mens">Menswear</Link>
             <Link href="/markets">Markets We Serve</Link>
             <Link href="/services">Services</Link>
             <Link href="/custom-order">OEM / Private Label</Link>
             <Link href="/how-it-works">How It Works</Link>
+            <Link href="/certifications">Certifications</Link>
+            <Link href="/testimonials">Testimonials</Link>
           </div>
         </div>
 

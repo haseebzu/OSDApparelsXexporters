@@ -455,6 +455,7 @@ export default function HomePage() {
                   </Reveal>
                 ))}
               </div>
+              <p className="section-text"><Link href="/testimonials">View all reviews</Link></p>
             </div>
           </div>
         </div>

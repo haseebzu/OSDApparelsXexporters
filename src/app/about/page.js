@@ -6,6 +6,7 @@ import {
   Handshake,
   Compass,
 } from "lucide-react";
+import Link from "next/link";
 import { Reveal } from "@/components/shared/Reveal";
 import { SkillCounters } from "@/components/about/SkillCounters";
 import { contact, stats, trustPoints } from "@/data/site";
@@ -187,6 +188,7 @@ export default function AboutPage() {
               that need responsive communication, commercial quality, and long-term manufacturing support they can rely
               on as collections grow.
             </p>
+            <p className="section-text">Read <Link href="/testimonials">buyer reviews</Link> about working with OSD Apparels.</p>
           </Reveal>
         </div>
       </section>

@@ -1,4 +1,5 @@
 import { PageHero } from "@/components/shared/PageHero";
+import Link from "next/link";
 import { Reveal } from "@/components/shared/Reveal";
 import { SectionIntro } from "@/components/shared/SectionIntro";
 import { certifications } from "@/data/site";
@@ -51,6 +52,7 @@ export default function SustainabilityPage() {
             </div>
           </Reveal>
         </div>
+        <p className="section-text">Review our <Link href="/certifications">certifications and compliance information</Link> alongside your buyer requirements.</p>
       </section>
 
       <section className="section section--light">
