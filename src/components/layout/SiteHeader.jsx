@@ -9,11 +9,6 @@ import { LanguageSwitcher } from "@/components/layout/LanguageSwitcher";
 import { CalBookingButton } from "@/components/shared/CalBookingButton";
 import { navigation } from "@/data/site";
 
-const productNavigation = [
-  { href: "/products/kids", label: "Kids Apparel" },
-  { href: "/products/mens", label: "Menswear" },
-];
-
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
@@ -54,7 +49,7 @@ export function SiteHeader() {
         </Link>
 
         <nav className="site-nav">
-          {[...navigation.slice(0, 3), ...productNavigation, ...navigation.slice(3)].map((item) => {
+          {navigation.map((item) => {
             const active = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
             return (
             <Link className={active ? "site-nav__link site-nav__link--active" : "site-nav__link"} key={item.href} href={item.href}>
@@ -84,7 +79,7 @@ export function SiteHeader() {
 
       {open ? (
         <div className="mobile-drawer">
-          {[...navigation.slice(0, 3), ...productNavigation, ...navigation.slice(3)].map((item) => (
+          {navigation.map((item) => (
             <Link key={item.href} href={item.href} onClick={() => setOpen(false)}>
               {item.label}
             </Link>

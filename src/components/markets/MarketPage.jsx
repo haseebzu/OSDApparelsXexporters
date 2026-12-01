@@ -8,7 +8,7 @@ import { Reveal } from "@/components/shared/Reveal";
 import { SectionIntro } from "@/components/shared/SectionIntro";
 import { marketContent } from "@/data/market-content";
 import { getMarket } from "@/data/catalog";
-import { buildBreadcrumbSchema } from "@/lib/metadata";
+import { buildBreadcrumbSchema, toAbsoluteUrl } from "@/lib/metadata";
 
 const marketTerms = {
   usa: { short: "US", focus: "buyer measurement charts, retail or warehouse packing requirements and complete delivery-address details", benefits: [["Develop your own fit", "Build the garment around your approved measurements, silhouette and size breakdown."], ["Coordinate your collection", "Bring fabric, print, embroidery, labels and packaging together in one manufacturing brief."], ["Review before bulk", "Use a paid sample to review the garment and request adjustments before production approval."], ["Plan delivery around your destination", "Include the delivery city, postcode and requested arrival date so manufacturing and shipping can be assessed together."]] },
@@ -24,8 +24,22 @@ export function MarketPage({ market }) {
   const terms = marketTerms[market.slug];
   const content = marketContent[market.slug];
   const breadcrumb = buildBreadcrumbSchema([{ name: "Home", path: "/" }, { name: "Markets", path: "/markets" }, { name: market.name, path: `/markets/${market.slug}` }]);
+  const pageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: content.title,
+    description: content.description,
+    url: toAbsoluteUrl(`/markets/${market.slug}`),
+    inLanguage: "en",
+    isPartOf: {
+      "@type": "WebSite",
+      name: "OSD Apparels",
+      url: toAbsoluteUrl("/"),
+    },
+  };
   const country = market.slug === "europe" ? "" : market.country;
   return <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb).replace(/</g, "\\u003c") }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema).replace(/</g, "\\u003c") }} />
     <PageHero eyebrow="International Apparel Manufacturing" title={`Custom apparel for buyers in ${market.name}`} text={`OSD Apparels manufactures in Pakistan for brands, retailers, uniform buyers and businesses ordering in bulk. For ${market.name} buyers, we can plan around ${terms.focus}.`} primaryCta={{ href: "#request-quote", label: `Quote for ${market.name}` }} bookingCta={{ label: "Book a Manufacturing Call" }} highlights={["Custom knitted & woven apparel", "Paid sample approval", "Buyer-led shipping planning"]} />
     <MarketWhySection marketSlug={market.slug} />
     <section className="section section--soft"><div className="container"><SectionIntro eyebrow="Product ranges" title={`Custom Products for ${terms.short} Brands`} text="The full OSD category range uses canonical product pages and the same supplied category images as the main catalogue." /><CategoryCardGrid loading="lazy" /></div></section>

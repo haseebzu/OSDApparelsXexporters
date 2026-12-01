@@ -16,6 +16,7 @@ import {
   trustPoints,
 } from "@/data/site";
 import { createMetadata } from "@/lib/metadata";
+import { MOQ } from "@/lib/site-config";
 
 const whoWeAreStats = [
   { value: "5+", label: "Years in Apparel" },
@@ -46,15 +47,15 @@ const landingProductImages = [
     src: "/images/men.jpg",
     alt: "Menswear collection",
     kicker: "Menswear",
-    moq: "50",
-    href: "/products",
+    moq: String(MOQ),
+    href: "/products/mens",
     title: "Apparel Collections",
   },
   {
     src: "/images/hero-kidswear.png",
     alt: "Kidswear collection",
     kicker: "Kidswear",
-    moq: "50",
+    moq: String(MOQ),
     href: "/products/kids",
     title: "Kidswear Programs",
   },
@@ -62,7 +63,7 @@ const landingProductImages = [
     src: "/images/Hoodiee.png",
     alt: "Gray hoodie product",
     kicker: "Fleece",
-    moq: "50",
+    moq: String(MOQ),
     href: "/products/hoodies",
     title: "Fleece & Hoodies",
   },
@@ -70,47 +71,47 @@ const landingProductImages = [
     src: "/images/Women.png",
     alt: "Womenswear collection",
     kicker: "Womenswear",
-    moq: "50",
-    href: "/products",
+    moq: String(MOQ),
+    href: "/products/premium-womenswear",
     title: "Womenswear Lines",
   },
   {
     src: "/images/men active.jpg",
     alt: "Activewear and performance collection",
     kicker: "Activewear",
-    moq: "50",
-    href: "/products",
+    moq: String(MOQ),
+    href: "/products/activewear-shorts",
     title: "Activewear Programs",
   },
   {
     src: "/images/denim.jpg",
     alt: "Denim collection",
     kicker: "Denim",
-    moq: "50",
-    href: "/products",
+    moq: String(MOQ),
+    href: "/products/denim",
     title: "Denim Development",
   },
   {
     src: "/images/outwear.png",
     alt: "Outerwear collection",
     kicker: "Outerwear",
-    moq: "50",
-    href: "/products",
+    moq: String(MOQ),
+    href: "/products/jackets",
     title: "Outerwear Programs",
   },
   {
     src: "/images/sleepwear.png",
     alt: "Loungewear collection",
     kicker: "Loungewear",
-    moq: "50",
-    href: "/products",
+    moq: String(MOQ),
+    href: "/products/loungewear",
     title: "Loungewear & Sleepwear",
   },
   {
     src: "/images/polooo.jpg",
     alt: "Accessories collection",
     kicker: "Accessories",
-    moq: "50",
+    moq: String(MOQ),
     href: "/custom-order",
     title: "Accessories",
   },
@@ -118,7 +119,7 @@ const landingProductImages = [
     src: "/images/teess.jpg",
     alt: "Sustainable apparel collection",
     kicker: "Sustainable",
-    moq: "50",
+    moq: String(MOQ),
     href: "/sustainability",
     title: "Sustainable Collections",
   },
@@ -126,7 +127,7 @@ const landingProductImages = [
     src: "/images/work wear.jpg",
     alt: "Uniforms and workwear collection",
     kicker: "Uniforms",
-    moq: "50",
+    moq: String(MOQ),
     href: "/products/workwear-uniforms",
     title: "Uniforms & Workwear",
   },
@@ -227,9 +228,9 @@ const facilitySections = [
 ];
 
 export const metadata = createMetadata({
-  title: "Custom Clothing Manufacturer Pakistan | OSD Apparels",
+  title: "Garment Manufacturers in Pakistan | Custom Apparel | OSD",
   description:
-    "OSD Apparels is a custom clothing manufacturer in Faisalabad, Pakistan, offering private label apparel, knitted and woven garments, and worldwide export.",
+    "OSD Apparels is a Faisalabad-based apparel sourcing and manufacturing company for custom menswear and kidswear, with 50+ partner units. Get a quote.",
   path: "/",
   keywords: [
     "apparel manufacturer Pakistan",
@@ -458,6 +459,16 @@ export default function HomePage() {
               <p className="section-text"><Link href="/testimonials">View all reviews</Link></p>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <SectionIntro
+            eyebrow="Pakistan apparel manufacturing"
+            title="Garment Manufacturers in Pakistan"
+            text="OSD Apparels is a Faisalabad-based apparel sourcing and manufacturing company working with garment manufacturers across Pakistan. Through a network of 50+ partner manufacturing units we produce custom knitted and woven menswear and kidswear, including t-shirts, hoodies, denim and jackets, for buyers in the USA, UK, EU, Canada, Australia and the UAE. Pakistan apparel made to your specifications, from sampling to shipping."
+          />
         </div>
       </section>
 

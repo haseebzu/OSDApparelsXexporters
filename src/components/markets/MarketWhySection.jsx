@@ -1,5 +1,6 @@
 import { Boxes, ClipboardCheck, Ruler, Shirt, Truck } from "lucide-react";
 import { Reveal } from "@/components/shared/Reveal";
+import { MOQ } from "@/lib/site-config";
 
 const icons = [Boxes, Ruler, ClipboardCheck, Truck];
 const content = {
@@ -13,6 +14,8 @@ const content = {
 };
 
 export function MarketWhySection({ marketSlug }) {
-  const data = content[marketSlug];
-  return <section className="section market-why"><div className="container"><div className="market-why__layout"><div className="market-why__intro"><p className="section-eyebrow">WHY OSD</p><span className="market-why__rule" aria-hidden="true" /><h2>{data.heading}</h2><p>{data.intro}</p><div className="market-why__moq"><strong>50</strong><span>pieces to start</span></div></div><div className="market-why__grid">{data.cards.map(([title, description], index) => { const Icon = icons[index] || Shirt; return <Reveal className="market-why__card" key={title}><div className="market-why__card-top"><Icon className="market-why__icon" size={23} strokeWidth={1.6} aria-hidden="true" /><span className="market-why__number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span></div><h3>{title}</h3><p>{description}</p></Reveal>; })}</div></div></div></section>;
+  const replaceMoq = (value) => value.replace(/\b50\b/g, String(MOQ));
+  const base = content[marketSlug];
+  const data = { ...base, intro: replaceMoq(base.intro), cards: base.cards.map(([title, text]) => [replaceMoq(title), replaceMoq(text)]) };
+  return <section className="section market-why"><div className="container"><div className="market-why__layout"><div className="market-why__intro"><p className="section-eyebrow">WHY OSD</p><span className="market-why__rule" aria-hidden="true" /><h2>{data.heading}</h2><p>{data.intro}</p><div className="market-why__moq"><strong>{MOQ}</strong><span>pieces to start</span></div></div><div className="market-why__grid">{data.cards.map(([title, description], index) => { const Icon = icons[index] || Shirt; return <Reveal className="market-why__card" key={title}><div className="market-why__card-top"><Icon className="market-why__icon" size={23} strokeWidth={1.6} aria-hidden="true" /><span className="market-why__number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span></div><h3>{title}</h3><p>{description}</p></Reveal>; })}</div></div></div></section>;
 }

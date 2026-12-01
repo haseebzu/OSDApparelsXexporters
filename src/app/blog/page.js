@@ -6,9 +6,9 @@ import { getPublishedBlogPosts } from "@/lib/blog-posts";
 import { createMetadata, buildBreadcrumbSchema, brand } from "@/lib/metadata";
 
 export const metadata = createMetadata({
-  title: "Apparel Manufacturing & Private Label Blog | OSD",
+  title: "Apparel Sourcing & Manufacturing Guides | OSD Apparels",
   description:
-    "Guides on apparel manufacturing in Pakistan, private label clothing for startups, menswear trends and kidswear production for global brands.",
+    "Practical guides to private label clothing, garment sourcing from Pakistan, production planning, quality checks and export for fashion brands worldwide.",
   path: "/blog",
   keywords: [
     "garment manufacturing blog",
@@ -72,9 +72,8 @@ export default async function BlogPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema).replace(/</g, "\\u003c") }} />
       <PageHero
         eyebrow="Blog"
-        title="Launch-ready content that supports search visibility and buyer education."
-        text="The blog index follows the same refined visual system as the rest of the frontend so it feels like part of the same premium product."
-        highlights={["SEO Content", "Buyer Education", "Brand Authority"]}
+        title="Apparel sourcing and manufacturing guides for fashion brands."
+        text="Practical guides on private label clothing, garment sourcing from Pakistan, production planning and export for fashion brands."
       />
       <section className="section">
         <div className="container blog-grid">

@@ -18,7 +18,7 @@ const heroStates = [
   {
     id: "state-1",
     topline: "We Export",
-    display: "CUSTOM\nAPPAREL\nMANUFACTURING",
+    display: "Custom Clothing Manufacturer in Faisalabad, Pakistan",
     image: "/images/hero1.png",
   },
   {

@@ -70,8 +70,11 @@ export function createMetadata({
   publishedTime,
   modifiedTime,
   category,
-  keywords,
 }) {
+  // Production is always indexable. Only Vercel preview deployments may opt out.
+  const previewNoIndex =
+    process.env.NEXT_PUBLIC_ENV !== "production" && process.env.VERCEL_ENV === "preview";
+  const shouldNoIndex = noIndex || previewNoIndex;
   const url = toAbsoluteUrl(path);
   const socialImages = normalizeImages(images);
 
@@ -83,13 +86,12 @@ export function createMetadata({
       canonical: path,
     },
     category,
-    ...(keywords?.length ? { keywords } : {}),
     robots: {
-      index: !noIndex,
-      follow: !noIndex,
+      index: !shouldNoIndex,
+      follow: !shouldNoIndex,
       googleBot: {
-        index: !noIndex,
-        follow: !noIndex,
+        index: !shouldNoIndex,
+        follow: !shouldNoIndex,
         "max-video-preview": -1,
         "max-image-preview": "large",
         "max-snippet": -1,

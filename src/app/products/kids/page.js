@@ -6,6 +6,7 @@ import { SectionIntro } from "@/components/shared/SectionIntro";
 import { getCategoryImage, getFamily } from "@/lib/products";
 import { buildBreadcrumbSchema, createMetadata } from "@/lib/metadata";
 import { buildProductCategorySchema } from "@/lib/product-schema";
+import { MOQ_STANDARD_TEXT } from "@/lib/site-config";
 
 const familySlug = "kids";
 
@@ -69,7 +70,7 @@ export default function KidsProductsPage() {
                     />
                   </div>
                   <div className="product-card__body">
-                    <p className="product-card__eyebrow">Minimum order: 50 pieces per style/design.</p>
+                    <p className="product-card__eyebrow">{MOQ_STANDARD_TEXT}</p>
                     <h3>{cat.title}</h3>
                     <p>{cat.description}</p>
                   </div>

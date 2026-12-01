@@ -1,3 +1,5 @@
+import { MOQ } from "@/lib/site-config";
+
 // Destination guidance is intentionally limited to facts checked against the
 // linked first-party sources on 2026-11-12. It is not legal or customs advice.
 const common = {
@@ -5,7 +7,7 @@ const common = {
   ordering: [
     ["How are samples handled?", "Samples are paid and must be approved before bulk production."],
     ["How are shipping terms confirmed?", "The quotation confirms the agreed EXW, FOB, CIF or DDP arrangement where supported, together with costs and scope."],
-    ["What is the minimum order?", "The general minimum is 50 pieces per style/design, or 50 sets for matching sets. Colour and size allocation is confirmed in the quotation."],
+    ["What is the minimum order?", `The general minimum is ${MOQ} pieces per style/design, or ${MOQ} sets for matching sets. Colour and size allocation is confirmed in the quotation.`],
   ],
 };
 

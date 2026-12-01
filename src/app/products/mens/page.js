@@ -6,6 +6,7 @@ import { SectionIntro } from "@/components/shared/SectionIntro";
 import { getCategoryImage, getFamily } from "@/lib/products";
 import { buildBreadcrumbSchema, createMetadata } from "@/lib/metadata";
 import { buildProductCategorySchema } from "@/lib/product-schema";
+import { MOQ_STANDARD_TEXT } from "@/lib/site-config";
 
 const familySlug = "mens";
 
@@ -50,6 +51,7 @@ export default function MensProductsPage() {
             text="Select a category to start a custom menswear manufacturing enquiry. Share the garment, material, and design requirements for your project when you request a quote."
             align="left"
           />
+          <p className="section-text"><Link href="/products/activewear-shorts">Explore sportswear and activewear manufacturing.</Link></p>
 
           <div className="cards-grid">
             {family.categories.map((cat, i) => {
@@ -69,7 +71,7 @@ export default function MensProductsPage() {
                     />
                   </div>
                   <div className="product-card__body">
-                    <p className="product-card__eyebrow">Minimum order: 50 pieces per style/design.</p>
+                    <p className="product-card__eyebrow">{MOQ_STANDARD_TEXT}</p>
                     <h3>{cat.title}</h3>
                     <p>{cat.description}</p>
                   </div>

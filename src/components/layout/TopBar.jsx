@@ -1,6 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import { MOQ_STANDARD_TEXT } from "@/lib/site-config";
 
 export function TopBar() {
   const pathname = usePathname();
@@ -14,7 +15,7 @@ export function TopBar() {
         <span>Modern Fashion Manufacturer & Exporter Worldwide</span>
         <span>Custom Knitted and Woven Garments</span>
         <span>Private Label and OEM Development</span>
-        <span>Minimum order: 50 pieces per style/design.</span>
+        <span>{MOQ_STANDARD_TEXT}</span>
         <span>Worldwide Export Support</span>
       </div>
     </div>
