@@ -7,6 +7,8 @@ import { getCategoryImage, getFamily } from "@/lib/products";
 import { buildBreadcrumbSchema, createMetadata } from "@/lib/metadata";
 import { buildProductCategorySchema } from "@/lib/product-schema";
 import { MOQ_STANDARD_TEXT } from "@/lib/site-config";
+import { relatedLinksByProduct } from "@/lib/related-links";
+import { ProductPlanningResources } from "@/components/products/ProductPlanningResources";
 
 const familySlug = "kids";
 
@@ -25,6 +27,7 @@ export const metadata = createMetadata({
 
 export default function KidsProductsPage() {
   const family = getFamily(familySlug);
+  const relatedLinks = relatedLinksByProduct.kids;
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: "Home", path: "/" },
     { name: "Products", path: "/products" },
@@ -48,7 +51,7 @@ export default function KidsProductsPage() {
           <SectionIntro
             eyebrow="Catalog"
             title="Browse kidswear categories for schoolwear, basics, and retail programs"
-            text="Select a category to start a custom kidswear manufacturing enquiry. Share the garment, material, and design requirements for your project when you request a quote."
+            text="Select a category to start a custom kidswear manufacturing enquiry with a Pakistan-based manufacturer, wholesale supplier and exporter. Share the garment, material, and design requirements for your project when you request a quote."
             align="left"
           />
 
@@ -83,6 +86,7 @@ export default function KidsProductsPage() {
           </div>
         </div>
       </section>
+      <ProductPlanningResources guides={relatedLinks.guides} actions={relatedLinks.actions} />
     </>
   );
 }

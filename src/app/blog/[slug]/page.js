@@ -6,6 +6,7 @@ import { getPublishedBlogPostBySlug, getPublishedBlogPosts } from "@/lib/blog-po
 import { brand, buildBreadcrumbSchema, createMetadata, toAbsoluteUrl } from "@/lib/metadata";
 
 import { getBlogSeo, toIsoDate } from "@/lib/blog-seo";
+import { defaultBlogRelatedLinks, relatedLinksByBlogSlug } from "@/lib/related-links";
 
 export const revalidate = 3600;
 export const dynamicParams = true;
@@ -114,6 +115,7 @@ export async function generateMetadata({ params }) {
 export default async function BlogPostPage({ params }) {
   const { slug } = await params;
   const post = await getPublishedBlogPostBySlug(slug);
+  const relatedPages = relatedLinksByBlogSlug[post.slug] || defaultBlogRelatedLinks;
   const coverImage = post.cover_image || "/images/osd-logo.png";
   const publishedTime = toIsoDate(post.published_at);
   const modifiedTime = toIsoDate(post.updated_at) || publishedTime;
@@ -166,6 +168,7 @@ export default async function BlogPostPage({ params }) {
               ) : null}
             </p>
             <ArticleContent content={post.content} slug={post.slug} />
+            <section className="detail-card"><h2>Related pages</h2><ul>{relatedPages.map((item) => <li key={item.href}><Link href={item.href}>{item.label}</Link></li>)}</ul></section>
           </article>
           <Reveal className="side-panel">
             <h3>Ready to manufacture?</h3>

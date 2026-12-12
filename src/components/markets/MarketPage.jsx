@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { QuoteForm } from "@/components/forms/QuoteForm";
 import { CategoryCardGrid } from "@/components/products/CategoryCardGrid";
 import { MarketShippingSection } from "@/components/markets/MarketShippingSection";
@@ -53,4 +54,3 @@ export function MarketPage({ market }) {
     <section className="section"><div className="container"><SectionIntro eyebrow="Related destinations" title="Explore nearby market guidance" text="Requirements differ by destination. Use the relevant destination page before confirming label or shipping details." /><div className="cards-grid">{content.related.map((slug) => { const related = getMarket(slug); return <Reveal className="detail-card" key={slug}><div className="custom-order-card__body"><h3>{related.name}</h3><p>Custom apparel manufacturing guidance for {related.name} buyers.</p><Link className="button button--outline" href={`/markets/${slug}`}>Explore {related.name}</Link></div></Reveal>; })}</div><p><Link href="/products">Explore OSD product categories</Link></p></div></section>
   </>;
 }
-import Link from "next/link";

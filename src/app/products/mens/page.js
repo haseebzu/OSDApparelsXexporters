@@ -7,6 +7,8 @@ import { getCategoryImage, getFamily } from "@/lib/products";
 import { buildBreadcrumbSchema, createMetadata } from "@/lib/metadata";
 import { buildProductCategorySchema } from "@/lib/product-schema";
 import { MOQ_STANDARD_TEXT } from "@/lib/site-config";
+import { relatedLinksByProduct } from "@/lib/related-links";
+import { ProductPlanningResources } from "@/components/products/ProductPlanningResources";
 
 const familySlug = "mens";
 
@@ -25,6 +27,7 @@ export const metadata = createMetadata({
 
 export default function MensProductsPage() {
   const family = getFamily(familySlug);
+  const relatedLinks = relatedLinksByProduct.mens;
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: "Home", path: "/" },
     { name: "Products", path: "/products" },
@@ -84,6 +87,7 @@ export default function MensProductsPage() {
           </div>
         </div>
       </section>
+      <ProductPlanningResources guides={relatedLinks.guides} actions={relatedLinks.actions} />
     </>
   );
 }

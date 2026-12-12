@@ -467,7 +467,7 @@ export default function HomePage() {
           <SectionIntro
             eyebrow="Pakistan apparel manufacturing"
             title="Garment Manufacturers in Pakistan"
-            text="OSD Apparels is a Faisalabad-based apparel sourcing and manufacturing company working with garment manufacturers across Pakistan. Through a network of 50+ partner manufacturing units we produce custom knitted and woven menswear and kidswear, including t-shirts, hoodies, denim and jackets, for buyers in the USA, UK, EU, Canada, Australia and the UAE. Pakistan apparel made to your specifications, from sampling to shipping."
+            text="OSD Apparels is a Faisalabad-based apparel manufacturer producing custom knitted and woven menswear and kidswear, including t-shirts, hoodies, denim and jackets, for buyers in the USA, UK, EU, Canada, Australia and the UAE. With trusted knitting and dyeing partners supporting our production, we make Pakistan apparel to your specifications, from sampling to shipping."
           />
         </div>
       </section>
