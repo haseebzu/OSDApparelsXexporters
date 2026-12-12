@@ -1,4 +1,5 @@
 import { PageHero } from "@/components/shared/PageHero";
+import Link from "next/link";
 import { Reveal } from "@/components/shared/Reveal";
 import { SectionIntro } from "@/components/shared/SectionIntro";
 import { certifications } from "@/data/site";
@@ -8,7 +9,7 @@ export const metadata = createMetadata({
   title: "Sustainable Apparel Manufacturing Pakistan | OSD Apparels",
   path: "/sustainability",
   description:
-    "Explore OSD Apparels approach to sustainable apparel manufacturing in Pakistan, with material considerations, production practices, and documentation for buyer review.",
+    "How OSD Apparels approaches sustainable apparel manufacturing in Pakistan: material options, production practices and documentation for buyer review.",
   keywords: [
     "sustainable clothing manufacturer Pakistan",
     "ethical garment manufacturer Pakistan",
@@ -51,6 +52,7 @@ export default function SustainabilityPage() {
             </div>
           </Reveal>
         </div>
+        <p className="section-text">Review our <Link href="/certifications">certifications and compliance information</Link> alongside your buyer requirements.</p>
       </section>
 
       <section className="section section--light">

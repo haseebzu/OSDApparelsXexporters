@@ -72,7 +72,7 @@ export default function RootLayout({ children }) {
   const organizationSchema = buildOrganizationSchema();
 
   return (
-    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
+    <html lang="en-GB" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <script
           type="application/ld+json"

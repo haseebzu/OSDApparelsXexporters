@@ -5,6 +5,7 @@ import { CalBookingButton } from "@/components/shared/CalBookingButton";
 import { Reveal } from "@/components/shared/Reveal";
 import { contact } from "@/data/site";
 import { buildBreadcrumbSchema, createMetadata } from "@/lib/metadata";
+import { MOQ_STANDARD_TEXT } from "@/lib/site-config";
 
 export const metadata = createMetadata({
   title: "Contact OSD Apparels | Apparel Manufacturer Pakistan",
@@ -91,7 +92,7 @@ export default function ContactPage() {
             <div className="contact-page__trust-grid">
               <span>Worldwide Export Support</span>
               <span>Private Label Manufacturing</span>
-              <span>Minimum order: 50 pieces per style/design.</span>
+              <span>{MOQ_STANDARD_TEXT}</span>
               <span>Fast Sampling Response</span>
               <span>Knitted & Woven Garments</span>
             </div>

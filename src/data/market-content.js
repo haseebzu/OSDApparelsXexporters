@@ -1,3 +1,5 @@
+import { MOQ } from "@/lib/site-config";
+
 // Destination guidance is intentionally limited to facts checked against the
 // linked first-party sources on 2026-11-12. It is not legal or customs advice.
 const common = {
@@ -5,7 +7,7 @@ const common = {
   ordering: [
     ["How are samples handled?", "Samples are paid and must be approved before bulk production."],
     ["How are shipping terms confirmed?", "The quotation confirms the agreed EXW, FOB, CIF or DDP arrangement where supported, together with costs and scope."],
-    ["What is the minimum order?", "The general minimum is 50 pieces per style/design, or 50 sets for matching sets. Colour and size allocation is confirmed in the quotation."],
+    ["What is the minimum order?", `The general minimum is ${MOQ} pieces per style/design, or ${MOQ} sets for matching sets. Colour and size allocation is confirmed in the quotation.`],
   ],
 };
 
@@ -155,7 +157,7 @@ const entries = {
       ["How is French VAT handled?", "Import VAT and customs treatment depend on the import arrangement. Confirm the live position with the importer’s broker."],
       ["Can Pakistan origin receive EU preference?", "Any preference depends on Pakistan’s eligibility, product origin and correct proof. We do not guarantee duty-free entry."],
       ["What is a suitable French sizing brief?", "Provide the brand’s own size chart, grading and fit references rather than assuming a numeric conversion."],
-      ["Can a capsule collection start with selected styles?", "Yes. Each selected style needs its own specification and meets the general 50-piece minimum per style/design."],
+      ["Can a capsule collection start with selected styles?", "Yes. Each selected style needs its own specification and meets the general 30-piece minimum per style/design."],
       ["Can French label artwork be reviewed before bulk?", "Yes. Include it in the paid-sample brief so placement and production details can be approved together."],
       ["How is country of origin shown?", "Origin wording must reflect actual manufacturing. OSD garments are made at the Faisalabad facility in Pakistan."],
       ["Can delivery be quoted to Corsica or overseas areas?", "Tell us the exact destination first; shipping and customs arrangements may differ from mainland France."],
@@ -171,7 +173,7 @@ const entries = {
       ["Can an OSD garment be labelled Made in Italy?", "No. Country-of-origin wording must be truthful. Garments manufactured by OSD are made in Faisalabad, Pakistan."],
       ["Is Italian-language artwork needed?", "The responsible Italian seller should confirm language requirements and provide final approved label wording before sampling."],
       ["How should Italian sizing be handled?", "Use your own measurements, grading and fit references. We do not convert sizes without an approved buyer chart."],
-      ["Can a boutique range start with limited styles?", "Yes. Each style is quoted separately and follows the general 50-piece minimum per style/design."],
+      ["Can a boutique range start with limited styles?", "Yes. Each style is quoted separately and follows the general 30-piece minimum per style/design."],
       ["Does EU preference guarantee no duty?", "No. Any preference depends on live eligibility, origin rules and proof. Confirm the current position with your broker."],
       ["What does an Italian importer need to confirm?", "The importer should confirm commodity classification, EORI/customs representation, origin evidence and tax obligations."],
       ["Can labels and packaging be coordinated?", "Yes. Share brand labels, care information, hang tags and packing instructions in the product brief."],

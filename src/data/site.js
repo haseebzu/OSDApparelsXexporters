@@ -1,15 +1,17 @@
+import { MOQ as MINIMUM_ORDER, MOQ_STANDARD_TEXT, MOQ_SET_TEXT } from "@/lib/site-config";
+
 export const contact = {
   email: "osdapparels@gmail.com",
   phone: "+92 3234578442",
   whatsapp: "+92 3234578442",
   address: "97 C, Model City 1, Canal Road, Faisalabad, Punjab, Pakistan",
-  hours: "Contact us to arrange a call",
+  hours: "Monâ€“Sat 9:00â€“19:00",
 };
 
 export const MOQ = {
-  standard: "Minimum order: 50 pieces per style/design.",
-  set: "Minimum order: 50 sets per style/design.",
-  basics: "Minimum order: 50 pieces per style/design. Colour and size allocation is confirmed in the quotation.",
+  standard: MOQ_STANDARD_TEXT,
+  set: MOQ_SET_TEXT,
+  basics: `${MOQ_STANDARD_TEXT} Colour and size allocation is confirmed in the quotation.`,
 };
 
 export const socials = {
@@ -57,7 +59,7 @@ export const heroSlides = [
 
 export const stats = [
   { label: "Manufacturing base", value: "Faisalabad" },
-  { label: "Minimum Order", value: "50 pcs per style/design" },
+  { label: "Minimum Order", value: `${MINIMUM_ORDER} pcs per style/design` },
   { label: "Garment types", value: "Knitted & woven" },
   { label: "Sampling", value: "Paid approval" },
   { label: "Allocation", value: "Quote-confirmed" },
@@ -359,7 +361,7 @@ function createShowcaseProducts(group, family) {
       family,
       category: category.slug,
       title: `${category.title} ${item}`,
-      subtitle: `${category.fabrics[0]} â€¢ MOQ 50 pcs/style`,
+      subtitle: `${category.fabrics[0]} â€¢ MOQ ${MINIMUM_ORDER} pcs/style`,
       tone: index % 3,
       description: category.description,
       fabrics: category.fabrics,
@@ -428,7 +430,7 @@ export const printingTechniques = [
 
 export const trustPoints = [
   "Dedicated account communication",
-  "Minimum order: 50 pieces per style/design.",
+  MOQ_STANDARD_TEXT,
   "Sampling before bulk confirmation",
   "Export support for global buyers",
   "Screen printing, puff printing, DTG, sublimation, heat transfer, embroidery, and garment washing/finishing available",

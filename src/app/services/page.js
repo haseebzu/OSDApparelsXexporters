@@ -4,7 +4,7 @@ import { buildBreadcrumbSchema, createMetadata } from "@/lib/metadata";
 export const metadata = createMetadata({
   title: "Apparel Manufacturing Services | OSD Apparels",
   description:
-    "Explore OSD Apparels custom knitted and woven apparel manufacturing, from buyer-provided specifications and samples to production, quality checks, decoration, and shipping arrangements.",
+    "Custom knitted and woven apparel manufacturing in Pakistan: sampling from your specs, production, quality checks, decoration and shipping support.",
   path: "/services",
   keywords: [
     "custom clothing manufacturer low MOQ",

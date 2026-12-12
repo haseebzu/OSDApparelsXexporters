@@ -16,6 +16,7 @@ import {
   Tags,
 } from "lucide-react";
 import { Reveal } from "@/components/shared/Reveal";
+import { MOQ, MOQ_STANDARD_TEXT } from "@/lib/site-config";
 
 const iconMap = {
   Rocket,
@@ -199,7 +200,7 @@ const serviceSections = [
     title: "Start with a small order, scale when you're ready",
     image: "/images/Low moq.jpg",
     paragraphs: [
-      "Minimum order: 50 pieces per style/design.",
+      MOQ_STANDARD_TEXT,
       "Custom samples are charged according to the product, and buyers approve a sample before bulk production.",
     ],
     pills: [
@@ -213,7 +214,7 @@ const serviceSections = [
     side: {
       type: "stats",
       items: [
-        { value: "50 pcs", label: "per style/design" },
+        { value: `${MOQ} pcs`, label: "per style/design" },
         { value: "Product-based", label: "sample charge" },
         { value: "Required", label: "sample approval" },
         { value: "Quote", label: "quantity breakdown" },
@@ -328,7 +329,13 @@ export function ServicesPageContent() {
           <h1 className="services-page__title">Custom clothing manufacturing services for bulk and export buyers</h1>
           <p className="services-page__subtitle">
             OSD Apparels manufactures custom knitted and woven apparel for bulk orders from brands, retailers, and
-            other businesses. Minimum order: 50 pieces per style/design.
+            other businesses. {MOQ_STANDARD_TEXT}
+          </p>
+          <p className="services-page__subtitle">
+            Our services cover the full path from design to delivery for brands sourcing garments in Pakistan: product development and sampling, fabric sourcing, cut-and-sew production, printing and embroidery, quality inspection and export shipping.
+          </p>
+          <p className="services-page__subtitle">
+            Explore <Link href="/products/activewear-shorts">sportswear and activewear manufacturing</Link> and <Link href="/products/premium-womenswear">premium womenswear manufacturing</Link> for your product brief.
           </p>
         </Reveal>
 

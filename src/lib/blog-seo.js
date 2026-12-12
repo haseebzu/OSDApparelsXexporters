@@ -61,11 +61,11 @@ const articleMetadata = {
   },
   "kids-clothing-manufacturing-guide": {
     "title": "Kids Clothing Manufacturing: Wholesale Buyer Guide | OSD",
-    "description": "Planning kids' clothing manufacturing requires care around safety and compliance. Here is what buyers need to confirm about fabric, certification, and production."
+    "description": "Wholesale kids clothing manufacturing guide: what buyers should confirm on fabric safety, certification and production before placing an order."
   },
   "source-custom-sportswear-activewear-pakistan": {
     "title": "Custom Activewear Manufacturing in Pakistan | OSD Apparels",
-    "description": "Explore custom sportswear and activewear manufacturing in Pakistan, including garment requirements, sublimation printing, minimum orders, and production discussions."
+    "description": "Source custom sportswear and activewear in Pakistan: garment requirements, sublimation printing, minimum orders and production steps explained."
   },
   "fabric-gsm-guide-tshirts-hoodies-sportswear": {
     "title": "Fabric GSM Guide for T-Shirts & Hoodies | OSD Apparels",
@@ -89,7 +89,7 @@ const articleMetadata = {
   },
   "sustainable-apparel-manufacturing-guide": {
     "title": "Sustainable Apparel Manufacturing Guide | OSD Apparels",
-    "description": "A practical guide to sustainable apparel manufacturing, including fabrics, certifications, and manufacturing practices to assess for an eco-conscious clothing line."
+    "description": "A practical guide to sustainable apparel manufacturing: eco fabrics, certifications and production practices to check before launching your line."
   },
   "custom-hoodie-manufacturing-guide": {
     "title": "Custom Hoodie Manufacturing for Streetwear | OSD Apparels",
