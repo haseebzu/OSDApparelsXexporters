@@ -1,5 +1,7 @@
 "use client";
 
+import { trackEvent } from "@/lib/analytics";
+
 const CAL_LINK = "osd-apparels-j1l1kr/30min";
 const CAL_URL = "https://cal.com/osd-apparels-j1l1kr/30min";
 const CAL_NAMESPACE = "30min";
@@ -49,6 +51,7 @@ function initialiseCal() {
 
 export function CalBookingButton({ children, className = "button button--outline", onOpen }) {
   function handleClick(event) {
+    trackEvent("book_meeting_click");
     const wasLoaded = Boolean(window.Cal?.loaded);
     initialiseCal();
     onOpen?.(event);

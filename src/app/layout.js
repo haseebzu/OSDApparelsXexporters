@@ -1,4 +1,5 @@
 import { Inter, JetBrains_Mono } from "next/font/google";
+import { GoogleTagManager } from "@next/third-parties/google";
 import "@/app/globals.css";
 import { GoogleTranslate } from "@/components/layout/GoogleTranslate";
 import { Footer } from "@/components/layout/Footer";
@@ -65,6 +66,15 @@ export const metadata = {
       "max-snippet": -1,
     },
   },
+  ...(process.env.NEXT_PUBLIC_BING_VERIFICATION
+    ? {
+        verification: {
+          other: {
+            "msvalidate.01": process.env.NEXT_PUBLIC_BING_VERIFICATION,
+          },
+        },
+      }
+    : {}),
 };
 
 export default function RootLayout({ children }) {
@@ -84,6 +94,9 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className={`${inter.variable} ${mono.variable}`} suppressHydrationWarning>
+        {process.env.NEXT_PUBLIC_GTM_ID && process.env.VERCEL_ENV === "production" ? (
+          <GoogleTagManager gtmId={process.env.NEXT_PUBLIC_GTM_ID} />
+        ) : null}
         <GoogleTranslate />
         <TopBar />
         <SiteHeader />

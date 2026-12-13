@@ -3,6 +3,7 @@ import { QuoteForm } from "@/components/forms/QuoteForm";
 import { PageHero } from "@/components/shared/PageHero";
 import { CalBookingButton } from "@/components/shared/CalBookingButton";
 import { Reveal } from "@/components/shared/Reveal";
+import { TrackedLink } from "@/components/shared/TrackedLink";
 import { contact } from "@/data/site";
 import { buildBreadcrumbSchema, createMetadata } from "@/lib/metadata";
 import { MOQ_STANDARD_TEXT } from "@/lib/site-config";
@@ -53,7 +54,7 @@ export default function ContactPage() {
                   <PhoneCall size={18} />
                   <div>
                     <strong>Phone Number</strong>
-                    <a href={`tel:${contact.phone}`}>{contact.phone}</a>
+                    <TrackedLink eventName="phone_click" href={`tel:${contact.phone}`}>{contact.phone}</TrackedLink>
                   </div>
                 </div>
 
@@ -61,7 +62,7 @@ export default function ContactPage() {
                   <Mail size={18} />
                   <div>
                     <strong>Email Address</strong>
-                    <a href={`mailto:${contact.email}`}>{contact.email}</a>
+                    <TrackedLink eventName="email_click" href={`mailto:${contact.email}`}>{contact.email}</TrackedLink>
                   </div>
                 </div>
 
