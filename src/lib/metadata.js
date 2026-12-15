@@ -2,6 +2,12 @@ import { contact, socials } from "@/data/site";
 
 const siteUrl = "https://www.osdapparels.com";
 
+export const organizationId = `${siteUrl}/#organization`;
+export const websiteId = `${siteUrl}/#website`;
+
+// Schema.org expects E.164 phone numbers (no spaces).
+const toE164 = (phone = "") => phone.replace(/[^\d+]/g, "");
+
 export const brand = {
   name: "OSD Apparels",
   legalName: "OSD Apparels",
@@ -121,18 +127,19 @@ export function buildOrganizationSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": organizationId,
     name: brand.legalName,
-    url: brand.siteUrl,
+    url: `${brand.siteUrl}/`,
     logo: toAbsoluteUrl(brand.defaultImage),
     sameAs: brand.socialLinks,
     email: brand.contact.email,
-    telephone: brand.contact.phone,
+    telephone: toE164(brand.contact.phone),
     contactPoint: [
       {
         "@type": "ContactPoint",
         contactType: "sales",
         email: brand.contact.email,
-        telephone: brand.contact.phone,
+        telephone: toE164(brand.contact.phone),
         areaServed: "Worldwide",
         availableLanguage: ["en"],
       },
@@ -151,13 +158,11 @@ export function buildWebsiteSchema() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": websiteId,
     name: brand.name,
-    url: brand.siteUrl,
-    inLanguage: "en",
-    publisher: {
-      "@type": "Organization",
-      name: brand.legalName,
-    },
+    url: `${brand.siteUrl}/`,
+    inLanguage: "en-GB",
+    publisher: { "@id": organizationId },
   };
 
   const searchTarget = process.env.NEXT_PUBLIC_SITE_SEARCH_URL;

@@ -21,6 +21,9 @@ const guideTitles = {
   "source-mens-apparel-pakistan-2026-guide": "Sourcing menswear from Pakistan",
   "kidswear-manufacturing-guide-pakistan": "Kidswear manufacturing guide",
   "kids-clothing-manufacturing-guide": "Kids clothing manufacturing guide",
+  "oem-vs-odm-vs-private-label-apparel": "OEM, ODM and private label compared",
+  "custom-apparel-packaging-branding-guide": "Custom packaging and branding guide",
+  "apparel-quality-inspection-stages": "Apparel quality inspection stages",
 };
 
 export function ProductPlanningResources({ guides, actions }) {

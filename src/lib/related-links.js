@@ -54,17 +54,17 @@ export const relatedLinksByProduct = {
   hoodies: productLinks(["custom-hoodie-manufacturing-guide", "understanding-moq-clothing-manufacturing"]),
   "t-shirts": productLinks(["faisalabad-cotton-tshirts-high-demand", "fabric-gsm-guide-tshirts-hoodies-sportswear"]),
   sweatshirts: productLinks(["custom-hoodie-manufacturing-guide", "fabric-gsm-guide-tshirts-hoodies-sportswear"]),
-  "polo-shirts": productLinks(["workwear-uniform-manufacturing-guide", "private-label-clothing-manufacturing-pakistan"]),
+  "polo-shirts": productLinks(["workwear-uniform-manufacturing-guide", "oem-vs-odm-vs-private-label-apparel"]),
   denim: productLinks(["denim-manufacturing-101-pakistan", "aql-inspection-standards-explained"]),
   jackets: productLinks(["fob-vs-cif-vs-ddp-shipping-terms", "questions-to-ask-clothing-supplier"]),
   "activewear-shorts": productLinks(["source-custom-sportswear-activewear-pakistan", "dye-sublimation-printing-explained"]),
-  "premium-womenswear": productLinks(["fashion-trends-2026-what-to-source", "private-label-clothing-manufacturing-pakistan"]),
+  "premium-womenswear": productLinks(["fashion-trends-2026-what-to-source", "start-private-label-clothing-brand-2026"]),
   "workwear-uniforms": productLinks(["workwear-uniform-manufacturing-guide", "embroidery-vs-screen-printing-corporate-uniforms"]),
-  loungewear: productLinks(["coord-sets-trend-guide-2026", "start-private-label-clothing-brand-2026"]),
+  loungewear: productLinks(["custom-apparel-packaging-branding-guide", "start-private-label-clothing-brand-2026"]),
   caps: productLinks(["embroidery-vs-screen-printing-corporate-uniforms", "questions-to-ask-clothing-supplier"]),
   "basic-essentials": productLinks(["low-moq-clothing-manufacturer-startups", "understanding-moq-clothing-manufacturing"]),
   mens: productLinks(["source-mens-apparel-pakistan-2026-guide", "fashion-trends-2026-what-to-source"]),
-  kids: productLinks(["kidswear-manufacturing-guide-pakistan", "kids-clothing-manufacturing-guide"]),
+  kids: productLinks(["kids-clothing-manufacturing-guide", "apparel-quality-inspection-stages"]),
 };
 
-export const defaultProductRelatedLinks = productLinks(["private-label-clothing-manufacturing-pakistan", "understanding-moq-clothing-manufacturing"]);
+export const defaultProductRelatedLinks = productLinks(["start-private-label-clothing-brand-2026", "understanding-moq-clothing-manufacturing"]);

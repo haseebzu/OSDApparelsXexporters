@@ -3,7 +3,7 @@ import { PageHero } from "@/components/shared/PageHero";
 import { Reveal } from "@/components/shared/Reveal";
 import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
 import { getPublishedBlogPostBySlug, getPublishedBlogPosts } from "@/lib/blog-posts";
-import { brand, buildBreadcrumbSchema, createMetadata, toAbsoluteUrl } from "@/lib/metadata";
+import { brand, buildBreadcrumbSchema, createMetadata, organizationId, toAbsoluteUrl } from "@/lib/metadata";
 
 import { getBlogSeo, toIsoDate } from "@/lib/blog-seo";
 import { defaultBlogRelatedLinks, relatedLinksByBlogSlug } from "@/lib/related-links";
@@ -127,6 +127,7 @@ export default async function BlogPostPage({ params }) {
     image: [toAbsoluteUrl(coverImage)],
     author: {
       "@type": "Organization",
+      "@id": organizationId,
       name: brand.name,
       url: brand.siteUrl,
     },
@@ -136,6 +137,7 @@ export default async function BlogPostPage({ params }) {
     mainEntityOfPage: toAbsoluteUrl(`/blog/${post.slug}`),
     publisher: {
       "@type": "Organization",
+      "@id": organizationId,
       name: brand.name,
       logo: {
         "@type": "ImageObject",

@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { getImageAlt } from "@/lib/image-alt";
+import { MOQ } from "@/lib/site-config";
 import Link from "next/link";
 import {
   AnimatePresence,
@@ -117,6 +118,14 @@ function HeroHeadline({ state, priority = false }) {
           <h1 className={`hero-cutout__display hero-cutout__display--${state.id}${isLongDisplay ? " hero-cutout__display--long" : ""}`}>
             <AccentWord word={state.display} />
           </h1>
+          <div className="hero-cutout__mobile-intro">
+            <p className="hero-cutout__mobile-value">
+              Private-label clothing for brands in the USA, UK, Europe, Canada and Australia. Minimum {MOQ} pieces per style.
+            </p>
+            <Link href="/quote" className="button button--gold">
+              Request a Quote
+            </Link>
+          </div>
         </div>
 
         <div className="hero-cutout__visual" aria-hidden="true">

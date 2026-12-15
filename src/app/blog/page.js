@@ -3,7 +3,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/shared/PageHero";
 import { Reveal } from "@/components/shared/Reveal";
 import { getPublishedBlogPosts } from "@/lib/blog-posts";
-import { createMetadata, buildBreadcrumbSchema, brand } from "@/lib/metadata";
+import { createMetadata, buildBreadcrumbSchema, brand, organizationId } from "@/lib/metadata";
 
 export const metadata = createMetadata({
   title: "Apparel Sourcing & Manufacturing Guides | OSD Apparels",
@@ -58,6 +58,7 @@ export default async function BlogPage() {
       "Educational apparel manufacturing content for buyers, founders, retailers, and private-label brands.",
     publisher: {
       "@type": "Organization",
+      "@id": organizationId,
       name: brand.name,
       logo: {
         "@type": "ImageObject",
