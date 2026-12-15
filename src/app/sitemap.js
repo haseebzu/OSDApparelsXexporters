@@ -33,22 +33,9 @@ export default async function sitemap() {
     toIsoDate(post.updated_at) || toIsoDate(post.published_at),
   ]));
 
-  const pagePriority = {
-    "": 1,
-    "/about": 0.9,
-    "/products": 0.95,
-    "/products/kids": 0.9,
-    "/custom-order": 0.92,
-    "/services": 0.92,
-    "/blog": 0.82,
-    "/quote": 0.88,
-    "/contact": 0.88,
-  };
-
   return [...staticRoutes, ...postDates.keys()].map((path) => ({
     url: toAbsoluteUrl(path),
+    // Only real content dates are emitted; Google ignores changefreq and priority.
     ...(postDates.get(path) ? { lastModified: postDates.get(path) } : {}),
-    changeFrequency: path.startsWith("/blog/") ? "monthly" : "weekly",
-    priority: pagePriority[path] ?? (path.startsWith("/products/") ? 0.8 : 0.7),
   }));
 }

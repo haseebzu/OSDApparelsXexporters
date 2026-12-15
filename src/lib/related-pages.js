@@ -13,5 +13,5 @@ export const relatedGuidesByProduct = {
   hoodies: ["custom-hoodie-manufacturing-guide", "understanding-moq-clothing-manufacturing"],
   "t-shirts": ["faisalabad-cotton-tshirts-high-demand", "fabric-gsm-guide-tshirts-hoodies-sportswear"],
   sweatshirts: ["custom-hoodie-manufacturing-guide", "fabric-gsm-guide-tshirts-hoodies-sportswear"],
-  "polo-shirts": ["workwear-uniform-manufacturing-guide", "private-label-clothing-manufacturing-pakistan"],
+  "polo-shirts": ["workwear-uniform-manufacturing-guide", "oem-vs-odm-vs-private-label-apparel"],
 };

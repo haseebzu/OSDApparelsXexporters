@@ -5,6 +5,7 @@ import { Suspense, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { useForm } from "react-hook-form";
 import { countries } from "@/utils/countries";
+import { trackEvent } from "@/lib/analytics";
 
 const fields = [
   { name: "name", label: "Full Name", type: "text", required: true },
@@ -102,6 +103,7 @@ export function QuoteForm({ compact = false, sourcePage = "quote", title, intro,
       }
 
       setSubmitted(true);
+      trackEvent(sourcePage === "contact" ? "contact_form_submit" : "quote_form_submit");
       reset();
       setSelectedFiles([]);
       setValue("referenceImages", "");

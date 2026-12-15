@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FaInstagram, FaLinkedinIn } from "react-icons/fa6";
 import { contact, navigation, socials } from "@/data/site";
+import { TrackedLink } from "@/components/shared/TrackedLink";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -74,8 +75,8 @@ export function Footer() {
           <h3>Contact</h3>
           <div className="footer-links">
             <span>{contact.address}</span>
-            <a href={`mailto:${contact.email}`}>{contact.email}</a>
-            <a href={`tel:${contact.phone}`}>{contact.phone}</a>
+            <TrackedLink eventName="email_click" href={`mailto:${contact.email}`}>{contact.email}</TrackedLink>
+            <TrackedLink eventName="phone_click" href={`tel:${contact.phone}`}>{contact.phone}</TrackedLink>
             <a href={socials.tradewheel} target="_blank" rel="noopener noreferrer">
               TradeWheel company profile
             </a>

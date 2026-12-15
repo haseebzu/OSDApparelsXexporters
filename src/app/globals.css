@@ -7496,3 +7496,33 @@ body {
     border-radius: 24px;
   }
 }
+
+
+/* Mobile hero: keep the headline inside the viewport and surface the quote CTA above the artwork. */
+.hero-cutout__mobile-intro {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .hero-cutout__display--state-1 {
+    font-size: clamp(2.1rem, 10.5vw, 3rem);
+    letter-spacing: -0.06em;
+  }
+
+  .hero-cutout__mobile-intro {
+    display: grid;
+    gap: 14px;
+    margin-top: 18px;
+  }
+
+  .hero-cutout__mobile-value {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+    line-height: 1.55;
+  }
+
+  .hero-cutout__mobile-intro .button {
+    width: 100%;
+  }
+}

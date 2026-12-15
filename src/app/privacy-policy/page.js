@@ -24,6 +24,7 @@ export default function PrivacyPolicyPage() {
         <div className="container detail-card">
           <p>OSD Apparels collects only the information required to respond to enquiries, prepare quotes, and support business communication.</p>
           <p>Contact data is handled for commercial follow-up, internal review, and project coordination. Booking links open Cal.com, a third-party scheduling service; review its privacy information before submitting booking details. This page is not a legal final draft and should be reviewed before launch.</p>
+          <p>Google Analytics is used to measure site usage.</p>
         </div>
       </section>
     </>

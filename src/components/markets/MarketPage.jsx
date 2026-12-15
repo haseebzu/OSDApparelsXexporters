@@ -10,7 +10,7 @@ import { SectionIntro } from "@/components/shared/SectionIntro";
 import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
 import { marketContent } from "@/data/market-content";
 import { getMarket } from "@/data/catalog";
-import { buildBreadcrumbSchema, toAbsoluteUrl } from "@/lib/metadata";
+import { buildBreadcrumbSchema, toAbsoluteUrl, websiteId } from "@/lib/metadata";
 
 const marketTerms = {
   usa: { short: "US", focus: "buyer measurement charts, retail or warehouse packing requirements and complete delivery-address details", benefits: [["Develop your own fit", "Build the garment around your approved measurements, silhouette and size breakdown."], ["Coordinate your collection", "Bring fabric, print, embroidery, labels and packaging together in one manufacturing brief."], ["Review before bulk", "Use a paid sample to review the garment and request adjustments before production approval."], ["Plan delivery around your destination", "Include the delivery city, postcode and requested arrival date so manufacturing and shipping can be assessed together."]] },
@@ -32,12 +32,8 @@ export function MarketPage({ market }) {
     name: content.title,
     description: content.description,
     url: toAbsoluteUrl(`/markets/${market.slug}`),
-    inLanguage: "en",
-    isPartOf: {
-      "@type": "WebSite",
-      name: "OSD Apparels",
-      url: toAbsoluteUrl("/"),
-    },
+    inLanguage: "en-GB",
+    isPartOf: { "@id": websiteId },
   };
   const country = market.slug === "europe" ? "" : market.country;
   return <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb).replace(/</g, "\\u003c") }} />
