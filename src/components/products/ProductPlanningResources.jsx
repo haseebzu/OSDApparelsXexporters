@@ -24,6 +24,10 @@ const guideTitles = {
   "oem-vs-odm-vs-private-label-apparel": "OEM, ODM and private label compared",
   "custom-apparel-packaging-branding-guide": "Custom packaging and branding guide",
   "apparel-quality-inspection-stages": "Apparel quality inspection stages",
+  "private-label-streetwear-brand-launch": "Launching a private-label streetwear brand",
+  "screen-print-vs-dtg-vs-sublimation": "Screen printing, DTG and sublimation compared",
+  "mistakes-sourcing-clothing-overseas": "Mistakes to avoid when sourcing clothing overseas",
+  "pakistan-vs-bangladesh-vs-china-apparel-sourcing": "Pakistan, Bangladesh and China compared",
 };
 
 export function ProductPlanningResources({ guides, actions }) {
