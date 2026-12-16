@@ -30,6 +30,14 @@ const sources = {
     ["EUR-Lex: textile labelling Regulation 1007/2011", "https://eur-lex.europa.eu/eli/reg/2011/1007/oj"],
     ["EU TARIC consultation", "https://taxation-customs.ec.europa.eu/customs-4/calculation-customs-duties/customs-tariff_en"],
   ],
+  germany: [
+    ["European Commission: GSP", "https://policy.trade.ec.europa.eu/development-and-sustainability/generalised-scheme-preferences_en"],
+    ["EUR-Lex: textile labelling Regulation 1007/2011", "https://eur-lex.europa.eu/eli/reg/2011/1007/oj"],
+    ["EUR-Lex: PFHxA restriction Regulation 2024/2462", "https://eur-lex.europa.eu/eli/reg/2024/2462/oj"],
+    ["ECHA: substances restricted under REACH", "https://echa.europa.eu/substances-restricted-under-reach"],
+    ["BAFA: Supply Chain Due Diligence Act (LkSG)", "https://www.bafa.de/EN/Supply_Chain_Act/supply_chain_act_node.html"],
+    ["German Customs (Zoll)", "https://www.zoll.de/EN/Home/home_node.html"],
+  ],
   canada: [
     ["Competition Bureau: textile labelling requirements", "https://competition-bureau.canada.ca/en/labelling/textile-labelling/textile-labelling-requirements"],
     ["Competition Bureau: textile labelling in a nutshell", "https://competition-bureau.canada.ca/en/labelling/textile-labelling/labelling-textile-requirements-nutshell"],
@@ -95,7 +103,7 @@ const entries = {
     ],
   },
   europe: {
-    title: "Custom Apparel Manufacturer for Europe | OSD", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for European buyers, with paid samples and quote-confirmed shipping.", related: ["france", "italy", "uk"],
+    title: "Custom Apparel Manufacturer for Europe | OSD", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for European buyers, with paid samples and quote-confirmed shipping.", related: ["germany", "france", "italy"],
     faqs: [
       ["What textile labelling rule applies in the EU?", "EU Regulation 1007/2011 sets textile fibre-name and fibre-composition labelling rules. The responsible importer should confirm the final country-language and product requirements."],
       ["Can one delivery plan cover every European destination?", "No. Tell us the actual destination country. EU and non-EU destinations such as the UK, Switzerland and Norway need different customs assessment."],
@@ -109,6 +117,20 @@ const entries = {
       ["What should an EU importer confirm before dispatch?", "The importer should confirm classification, origin evidence, EORI/customs representation and local compliance obligations."],
       ["Can I provide multi-language label artwork?", "Yes. Supply final artwork and placement requirements before the sample is approved."],
       ["What delivery details should I provide?", "Share the exact country, postcode, recipient and warehouse instructions so shipping can be assessed accurately."],
+      ...common.ordering,
+    ],
+  },
+  germany: {
+    title: "Clothing Manufacturer for German Brands | OSD Apparels", description: "Custom clothing from OSD Apparels' own factory in Faisalabad, Pakistan, for German brands: 30-piece MOQ, REACH testing agreed before bulk, shipping to Hamburg.", related: ["europe", "france", "italy"],
+    faqs: [
+      ["Does OSD Apparels have its own factory?", "Yes. OSD Apparels manufactures in its own factory in Faisalabad, Pakistan, with cutting, stitching, printing, finishing and quality control on site."],
+      ["Which REACH restrictions apply to garments sold in Germany?", "Clothing placed on the EU market must meet REACH Annex XVII restrictions, including limits on certain azo dyes and formaldehyde and, since 10 October 2026, on PFHxA in clothing for the general public. Tell us the test package you require and we confirm laboratory testing before bulk production."],
+      ["Can you send REACH test reports for my garment?", "Test results depend on the fabric, colours and trims used, so they are arranged for your order. Testing and its cost are confirmed in the quotation; we do not supply generic reports."],
+      ["Can OSD answer LkSG supplier questionnaires?", "Yes. We share factory information and answer due-diligence questionnaires as part of onboarding. We do not claim third-party social-audit certification on this site."],
+      ["Does GSP+ mean duty-free import into Germany?", "Not automatically. GSP+ preference depends on Pakistan's eligibility, which is being renewed from 2027, on the product's tariff line and on valid proof of origin. The duty position is confirmed in each quote with your broker."],
+      ["What labelling do garments for German consumers need?", "Fibre composition under EU Regulation 1007/2011, in German for products sold to consumers in Germany, plus care labels as you specify. Provide approved artwork before the sample is made."],
+      ["How long does delivery to Germany take?", "Sea freight from Karachi to Hamburg or Bremerhaven typically takes about 5 to 7 weeks port to port; air freight takes a few days door to door. Transit is confirmed in each quote."],
+      ["Are GOTS or OEKO-TEX certified materials available?", "State the certification your order needs in the quote request. Our certifications page explains the documentation we can provide."],
       ...common.ordering,
     ],
   },

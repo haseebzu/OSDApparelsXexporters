@@ -230,7 +230,7 @@ const facilitySections = [
 export const metadata = createMetadata({
   title: "Garment Manufacturers in Pakistan | Custom Apparel | OSD",
   description:
-    "OSD Apparels is a Faisalabad-based apparel sourcing and manufacturing company for custom menswear and kidswear, with 50+ partner units. Get a quote.",
+    "OSD Apparels is a custom clothing manufacturer with its own factory in Faisalabad, Pakistan, making private-label apparel for global brands. Get a quote.",
   path: "/",
   keywords: [
     "apparel manufacturer Pakistan",
