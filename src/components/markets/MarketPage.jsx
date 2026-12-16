@@ -44,7 +44,7 @@ export function MarketPage({ market }) {
     <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Markets", href: "/markets" }, { label: market.name, href: `/markets/${market.slug}` }]} />
     <MarketWhySection marketSlug={market.slug} />
     <MarketComplianceSection marketSlug={market.slug} />
-    <section className="section section--soft"><div className="container"><SectionIntro eyebrow="Product ranges" title={`Custom Products for ${terms.short} Brands`} text="The full OSD category range uses canonical product pages and the same supplied category images as the main catalogue." /><CategoryCardGrid loading="lazy" /></div></section>
+    <section className="section section--soft"><div className="container"><SectionIntro eyebrow="Product ranges" title={`Custom Products for ${terms.short} Brands`} text={`Every product category we make in our own factory in Faisalabad is available to ${terms.short} brands.`} /><CategoryCardGrid loading="lazy" /></div></section>
     <MarketShippingSection marketSlug={market.slug} />
     <section className="section"><div className="container"><SectionIntro eyebrow="Sample to shipment" title="From inquiry to delivery" text="Review and approve your sample before bulk production begins." /><ManufacturingProcess /></div></section>
     <section className="section"><div className="container"><SectionIntro eyebrow="Buyer questions" title={`${market.name} manufacturing FAQs`} text={content.note} /><div className="faq-list">{content.faqs.map(([question, answer]) => <details className="faq-list__item" key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div></div></section>

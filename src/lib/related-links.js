@@ -51,19 +51,19 @@ export const relatedLinksByBlogSlug = {
 export const defaultBlogRelatedLinks = blogLinks("/products/t-shirts", "T-shirt manufacturing", "/markets/usa", "USA market guidance");
 
 export const relatedLinksByProduct = {
-  hoodies: productLinks(["custom-hoodie-manufacturing-guide", "understanding-moq-clothing-manufacturing"]),
-  "t-shirts": productLinks(["faisalabad-cotton-tshirts-high-demand", "fabric-gsm-guide-tshirts-hoodies-sportswear"]),
-  sweatshirts: productLinks(["custom-hoodie-manufacturing-guide", "fabric-gsm-guide-tshirts-hoodies-sportswear"]),
+  hoodies: productLinks(["custom-hoodie-manufacturing-guide", "understanding-moq-clothing-manufacturing", "private-label-streetwear-brand-launch"]),
+  "t-shirts": productLinks(["faisalabad-cotton-tshirts-high-demand", "fabric-gsm-guide-tshirts-hoodies-sportswear", "screen-print-vs-dtg-vs-sublimation"]),
+  sweatshirts: productLinks(["custom-hoodie-manufacturing-guide", "fabric-gsm-guide-tshirts-hoodies-sportswear", "private-label-streetwear-brand-launch"]),
   "polo-shirts": productLinks(["workwear-uniform-manufacturing-guide", "oem-vs-odm-vs-private-label-apparel"]),
-  denim: productLinks(["denim-manufacturing-101-pakistan", "aql-inspection-standards-explained"]),
-  jackets: productLinks(["fob-vs-cif-vs-ddp-shipping-terms", "questions-to-ask-clothing-supplier"]),
-  "activewear-shorts": productLinks(["source-custom-sportswear-activewear-pakistan", "dye-sublimation-printing-explained"]),
+  denim: productLinks(["denim-manufacturing-101-pakistan", "aql-inspection-standards-explained", "pakistan-vs-bangladesh-vs-china-apparel-sourcing"]),
+  jackets: productLinks(["fob-vs-cif-vs-ddp-shipping-terms", "questions-to-ask-clothing-supplier", "mistakes-sourcing-clothing-overseas"]),
+  "activewear-shorts": productLinks(["source-custom-sportswear-activewear-pakistan", "dye-sublimation-printing-explained", "screen-print-vs-dtg-vs-sublimation"]),
   "premium-womenswear": productLinks(["fashion-trends-2026-what-to-source", "start-private-label-clothing-brand-2026"]),
   "workwear-uniforms": productLinks(["workwear-uniform-manufacturing-guide", "embroidery-vs-screen-printing-corporate-uniforms"]),
   loungewear: productLinks(["custom-apparel-packaging-branding-guide", "start-private-label-clothing-brand-2026"]),
   caps: productLinks(["embroidery-vs-screen-printing-corporate-uniforms", "questions-to-ask-clothing-supplier"]),
-  "basic-essentials": productLinks(["low-moq-clothing-manufacturer-startups", "understanding-moq-clothing-manufacturing"]),
-  mens: productLinks(["source-mens-apparel-pakistan-2026-guide", "fashion-trends-2026-what-to-source"]),
+  "basic-essentials": productLinks(["low-moq-clothing-manufacturer-startups", "understanding-moq-clothing-manufacturing", "mistakes-sourcing-clothing-overseas"]),
+  mens: productLinks(["source-mens-apparel-pakistan-2026-guide", "fashion-trends-2026-what-to-source", "pakistan-vs-bangladesh-vs-china-apparel-sourcing"]),
   kids: productLinks(["kids-clothing-manufacturing-guide", "apparel-quality-inspection-stages"]),
 };
 

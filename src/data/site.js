@@ -5,7 +5,7 @@ export const contact = {
   phone: "+92 3234578442",
   whatsapp: "+92 3234578442",
   address: "97 C, Model City 1, Canal Road, Faisalabad, Punjab, Pakistan",
-  hours: "Monâ€“Sat 9:00â€“19:00",
+  hours: "Mon–Sat 9:00–19:00",
 };
 
 export const MOQ = {

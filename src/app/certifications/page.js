@@ -4,10 +4,10 @@ import { certifications } from "@/data/site";
 import { buildBreadcrumbSchema, createMetadata } from "@/lib/metadata";
 
 export const metadata = createMetadata({
-  title: "Garment Requirement Review | OSD Apparels",
+  title: "Certifications & Compliance Requirements | OSD Apparels",
   path: "/certifications",
   description:
-    "Discuss apparel material, documentation and destination requirements with OSD Apparels before sampling and quotation.",
+    "How OSD Apparels reviews certification and compliance requirements for your apparel order, from fibre labelling to chemical testing, before sampling.",
   keywords: [
     "garment manufacturing requirements",
     "apparel compliance Pakistan",
@@ -26,7 +26,7 @@ export default function CertificationsPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c") }} />
       <PageHero
-        eyebrow="Requirements review"
+        eyebrow="Certifications and compliance"
         title="Product documentation and requirements to confirm before manufacturing."
         text="OSD does not claim GOTS or any other certification on this site without current proof. Share the requirements your order must meet for review before sampling."
         highlights={["Buyer Requirements", "Documentation Review", "Product Discussion"]}
