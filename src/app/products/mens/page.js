@@ -13,9 +13,9 @@ import { ProductPlanningResources } from "@/components/products/ProductPlanningR
 const familySlug = "mens";
 
 export const metadata = createMetadata({
-  title: "Menswear Manufacturer in Pakistan | OSD Apparels OEM",
+  title: "Menswear Manufacturer Pakistan, MOQ 30 | OSD Apparels",
   description:
-    "Menswear manufacturer in Pakistan: custom hoodies, t-shirts, jackets, denim, activewear and co-ord sets for private label brands.",
+    "OEM and private-label menswear from our own factory in Faisalabad: hoodies, t-shirts, polos, jackets, denim and activewear. MOQ 30 per style. Free quote.",
   path: "/products/mens",
   keywords: [
     "men's clothing manufacturer Pakistan",
