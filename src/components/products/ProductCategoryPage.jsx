@@ -17,8 +17,8 @@ import { buildBreadcrumbSchema, toAbsoluteUrl } from "@/lib/metadata";
 const imageName = (src) => decodeURIComponent(src.split("/").at(-1) || "Product example").replace(/\.[^.]+$/, "");
 
 const categoryKeywordCopy = {
-  "activewear-shorts": "OSD Apparels sources custom sportswear and activewear in Pakistan for brands. Our partner units make gym wear, training shorts and sublimation-printed sportswear to your specifications, from fabric choice and fit to labels and packaging. Send a reference garment or tech pack and we arrange sampling before bulk production.",
-  "premium-womenswear": "Our womenswear range includes cotton dresses, tops, trousers and skirts, produced in Pakistan by our partner units to your specifications. Pakistan's cotton supply and knitwear experience make it well suited to everyday cotton dresses for private label brands.",
+  "activewear-shorts": "OSD Apparels manufactures custom sportswear and activewear for brands in its own factory in Faisalabad, Pakistan. We make gym wear, training shorts and sublimation-printed sportswear to your specifications, from fabric choice and fit to labels and packaging. Send a reference garment or tech pack and we arrange sampling before bulk production.",
+  "premium-womenswear": "Our womenswear range includes cotton dresses, tops, trousers and skirts, made in our own factory in Faisalabad, Pakistan, to your specifications. Pakistan's cotton supply and knitwear experience make it well suited to everyday cotton dresses for private label brands.",
 };
 
 const relatedCategoryLinks = {
