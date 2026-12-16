@@ -1,7 +1,18 @@
 const image = (folder, file) => `/images/${folder}/${file}`;
 
 export const categories = [
-  { slug: "hoodies", title: "Hoodies", folder: "Hoodies", images: ["Vinatge Graphical Hoodiee.png", "Smoking Kills Graphical Hoodiee.png", "Shinning DTF printing hoodiee.png", "Screen Print halloween Hoodie.png", "Screen Print Graphical Hoodiee.png", "Puff Print Hoodiee.png", "Halloween Skull Screen print Hoodiee.png", "Car lover Graphical Hoodiee.png", "Blond Graphical Hoodiee.png", "Asthethic Graphical Hoodiees.png"], styles: "Pullover, zip-up, oversized, cropped and boxy hoodie programs", details: "hood shape, pockets, ribbing, zips, drawcords and decoration placement" },
+  { slug: "hoodies", title: "Hoodies", folder: "Hoodies", images: ["brown-hoodie-vintage-artwork-back-print.jpg", "black-hoodie-red-white-back-print.jpg", "black-hoodie-gradient-star-dtf-print.jpg", "washed-black-hoodie-red-skull-print.jpg", "black-hoodie-white-tribal-screen-print.jpg", "burgundy-hoodie-puff-print-logo.jpg", "washed-black-hoodie-pink-skull-print.jpg", "white-hoodie-full-colour-car-graphic-print.jpg", "cream-hoodie-black-graphic-screen-print.jpg", "black-pullover-hoodie-slogan-back-print.jpg"], imageAlts: {
+    "brown-hoodie-vintage-artwork-back-print.jpg": "Brown pullover hoodie with vintage artwork screen printed on the back",
+    "black-hoodie-red-white-back-print.jpg": "Black hoodie with red and white graphic back print",
+    "black-hoodie-gradient-star-dtf-print.jpg": "Washed black hoodie with gradient star design in DTF print",
+    "washed-black-hoodie-red-skull-print.jpg": "Acid-wash black hoodie with red skull and lightning screen print",
+    "black-hoodie-white-tribal-screen-print.jpg": "Black hoodie with white tribal screen print on hood, back and sleeves",
+    "burgundy-hoodie-puff-print-logo.jpg": "Burgundy fleece hoodie with puff-printed chest logo and sleeve print",
+    "washed-black-hoodie-pink-skull-print.jpg": "Washed black hoodie with pink flaming skull print on front and sleeves",
+    "white-hoodie-full-colour-car-graphic-print.jpg": "White hoodie with a full-colour car graphic printed on the back",
+    "cream-hoodie-black-graphic-screen-print.jpg": "Cream fleece hoodie with black graphic screen print on the back",
+    "black-pullover-hoodie-slogan-back-print.jpg": "Black pullover hoodie with white slogan print on the back",
+  }, styles: "Pullover, zip-up, oversized, cropped and boxy hoodie programs", details: "hood shape, pockets, ribbing, zips, drawcords and decoration placement" },
   { slug: "polo-shirts", title: "Polo Shirts", folder: "Polo", images: ["Rugby polo.png", "real polo.png", "polo with red.png", "graphical polo.png", "Cropped polo.png", "bedmiton polo.png"], styles: "Pique, rugby, fashion and uniform polo directions", details: "collars, plackets, cuffs, stripe details, embroidery and button choices" },
   { slug: "t-shirts", title: "T-Shirts", folder: "T-shirts", images: ["Washed T-shirt.png", "Silence Graphical t-shirt.png", "Prosche lover Graphical t-shirt.png", "lover Graphical t-shirt.png", "Halloween Specail graphicl t-shirt.png", "Halloween graphical T-shirt.png", "Glow T-shirt.png", "Car lover graphical T-shirt.png", "Car love Graphical t-shit.png"], styles: "Crew, V-neck, long sleeve, oversized, boxy, cropped and graphic tee directions", details: "neckline, sleeve, fit, construction, artwork placement and finish" },
   { slug: "sweatshirts", title: "Sweatshirts", folder: "Sweatshirts", images: ["Vinateg Quanter zipper.png", "Sweatshirt.png", "Panel Sweatshirt.png", "Old money Quater zipper.png", "Graphics Sweat shirt.png", "Graphical Sweatshits.png", "Graphical screen print sweatshirt.png", "burdundy Quater zipper.png"], styles: "Crewneck, quarter-zip, panelled and graphic sweatshirt programs", details: "neckline, ribbing, fit, panels, zip construction and finishing" },

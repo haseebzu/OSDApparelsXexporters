@@ -6,9 +6,9 @@ import { printingTechniques } from "@/data/site";
 import { buildBreadcrumbSchema, createMetadata } from "@/lib/metadata";
 
 export const metadata = createMetadata({
-  title: "Private Label Clothing Manufacturer | OSD Apparels OEM",
+  title: "Private Label Clothing Manufacturer, MOQ 30 | OSD Apparels",
   description:
-    "Private label clothing manufacturer in Pakistan. Send a tech pack, reference garment or photo for sampling, custom labels, packaging and a shipping quote.",
+    "Send a tech pack, sample or photo and we make it in our own Faisalabad factory with your labels and packaging. MOQ 30 per style. Get a free quote.",
   path: "/custom-order",
   keywords: [
     "private label clothing manufacturer",

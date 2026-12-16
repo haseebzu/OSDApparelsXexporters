@@ -2,9 +2,9 @@ import { ServicesPageContent } from "@/components/services/ServicesPageContent";
 import { buildBreadcrumbSchema, createMetadata } from "@/lib/metadata";
 
 export const metadata = createMetadata({
-  title: "Apparel Manufacturing Services | OSD Apparels",
+  title: "Clothing Manufacturing Services Pakistan | OSD Apparels",
   description:
-    "Custom knitted and woven apparel manufacturing in Pakistan: sampling from your specs, production, quality checks, decoration and shipping support.",
+    "Sampling, cutting, stitching, printing, embroidery, QC and export shipping, all in OSD Apparels' own factory in Faisalabad. MOQ 30 per style. Free quote.",
   path: "/services",
   keywords: [
     "custom clothing manufacturer low MOQ",
