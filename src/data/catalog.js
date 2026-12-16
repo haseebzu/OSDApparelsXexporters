@@ -37,6 +37,7 @@ export const markets = [
   { slug: "usa", name: "United States", country: "United States", focus: "retail-ready specifications, size grading and clear product information" },
   { slug: "uk", name: "United Kingdom", country: "United Kingdom", focus: "brand presentation, size specifications and buyer-led labelling requirements" },
   { slug: "europe", name: "Europe", country: "Europe", focus: "regional collection planning, materials discussions and documentation to confirm during quotation" },
+  { slug: "germany", name: "Germany", country: "Germany", focus: "EU fibre labelling, REACH test requirements, supplier due-diligence questionnaires and delivery to German warehouses" },
   { slug: "canada", name: "Canada", country: "Canada", focus: "seasonal assortment planning, measurements and packaging requirements" },
   { slug: "australia", name: "Australia", country: "Australia", focus: "product specifications, size charts and destination shipping planning" },
   { slug: "france", name: "France", country: "France", focus: "fashion-led product development, finish references and French-market presentation requirements" },

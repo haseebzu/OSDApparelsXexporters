@@ -25,6 +25,13 @@ export const metadata = createMetadata({
   category: "About",
 });
 
+const factoryFacts = [
+  { title: "278+ stitching machines", text: "Operated by skilled, experienced machine operators." },
+  { title: "2,000 pieces per day", text: "Daily production capacity across our production lines." },
+  { title: "5 hanger systems", text: "Overhead hanger systems that move garments between operations efficiently." },
+  { title: "On-site processes", text: "Cutting, stitching, printing, finishing and quality control in the same factory." },
+];
+
 const coreValues = [
   {
     number: "01",
@@ -190,6 +197,29 @@ export default function AboutPage() {
             </p>
             <p className="section-text">Read <Link href="/testimonials">buyer reviews</Link> about working with OSD Apparels.</p>
           </Reveal>
+        </div>
+      </section>
+
+      <section className="section section--soft" aria-labelledby="our-factory-title">
+        <div className="container">
+          <Reveal className="testimonial-section__intro">
+            <p className="section-eyebrow">Our Factory</p>
+            <div className="section-accent" />
+            <h2 className="section-title" id="our-factory-title">Own production in Faisalabad, Pakistan</h2>
+            <p className="section-text">
+              OSD Apparels manufactures in its own factory in Faisalabad. Cutting, stitching, printing, finishing and
+              quality control are carried out on site, so your order is produced and checked under one roof rather than
+              passed between separate workshops.
+            </p>
+          </Reveal>
+          <div className="cards-grid">
+            {factoryFacts.map((fact, index) => (
+              <Reveal className="detail-card" delay={index * 0.05} key={fact.title}>
+                <h3>{fact.title}</h3>
+                <p>{fact.text}</p>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 

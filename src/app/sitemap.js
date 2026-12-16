@@ -4,7 +4,7 @@ const staticRoutes = [
   "/products",
   "/products/kids", "/products/mens",
   "/products/caps", "/products/basic-essentials", "/products/hoodies", "/products/polo-shirts", "/products/t-shirts", "/products/sweatshirts", "/products/denim", "/products/jackets", "/products/activewear-shorts", "/products/premium-womenswear", "/products/workwear-uniforms", "/products/loungewear",
-  "/markets", "/markets/usa", "/markets/uk", "/markets/europe", "/markets/canada", "/markets/australia", "/markets/france", "/markets/italy",
+  "/markets", "/markets/usa", "/markets/uk", "/markets/europe", "/markets/germany", "/markets/canada", "/markets/australia", "/markets/france", "/markets/italy",
   "/custom-order",
   "/services",
   "/how-it-works",

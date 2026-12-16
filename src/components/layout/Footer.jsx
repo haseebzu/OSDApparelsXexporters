@@ -63,6 +63,7 @@ export function Footer() {
             <Link href="/products/kids">Kids Apparel</Link>
             <Link href="/products/mens">Menswear</Link>
             <Link href="/markets">Markets We Serve</Link>
+            <Link href="/markets/germany">Manufacturing for Germany</Link>
             <Link href="/services">Services</Link>
             <Link href="/custom-order">OEM / Private Label</Link>
             <Link href="/how-it-works">How It Works</Link>
