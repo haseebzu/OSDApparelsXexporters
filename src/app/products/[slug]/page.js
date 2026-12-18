@@ -9,6 +9,11 @@ const categoryMetadata = {
     description:
       "Custom sportswear and activewear made in Pakistan: gym wear, shorts and sublimation-printed pieces for brands. Share your specs and get a quote.",
   },
+  "polo-shirts": {
+    title: "Polo T-Shirt Manufacturer in Pakistan, MOQ 30 | OSD Apparels",
+    description:
+      "Custom polo shirts from OSD Apparels' own factory in Faisalabad: pique, jersey or performance fabric, embroidered logos, MOQ 30 per style. Free quote.",
+  },
   "premium-womenswear": {
     description:
       "Premium womenswear manufacturing in Pakistan: cotton dresses, tops, trousers and skirts for private label brands. Share your specs and get a quote.",
