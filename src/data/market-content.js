@@ -17,12 +17,17 @@ const sources = {
     ["FTC: textile and wool labelling guidance", "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts"],
     ["CPSC: Children’s Product Certificate", "https://www.cpsc.gov/FAQ/Children%E2%80%99s-Product-Certificate"],
     ["CBP: importing into the United States", "https://www.cbp.gov/trade/basic-import-export/importing-into-the-united-states"],
+    ["CBP: marking of country of origin", "https://www.cbp.gov/trade/rulings/informed-compliance-publications/marking-country-origin-us-imports"],
+    ["CPSC: tracking labels on children’s products", "https://www.cpsc.gov/Business--Manufacturing/Business-Education/tracking-label/FAQ-Tracking-Labels-on-Childrens-Products"],
+    ["Federal Register: additional duty notice, 28 July 2026", "https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm"],
   ],
   uk: [
     ["GOV.UK: textile labelling", "https://www.gov.uk/guidance/textile-labelling"],
     ["GOV.UK: DCTS preference tiers", "https://www.gov.uk/guidance/preference-tiers-under-the-developing-countries-trading-scheme"],
     ["GOV.UK: DCTS rules of origin", "https://www.gov.uk/guidance/understanding-rules-of-origin-under-the-developing-countries-trading-scheme"],
     ["UK Integrated Online Tariff", "https://www.trade-tariff.service.gov.uk/find_commodity"],
+    ["GOV.UK: DCTS origin rule changes, January 2026", "https://www.gov.uk/government/publications/rules-of-origin-changes-under-the-developing-countries-trading-scheme-are-now-in-effect/update-improved-rules-of-origin-under-the-developing-countries-trading-dcts-are-now-in-effect"],
+    ["GOV.UK: import goods into the UK", "https://www.gov.uk/import-goods-into-uk"],
   ],
   europe: [
     ["European Commission: GSP", "https://policy.trade.ec.europa.eu/development-and-sustainability/generalised-scheme-preferences_en"],
@@ -65,42 +70,19 @@ const sources = {
 };
 
 const entries = {
+  // Page text is in market-deep-content.jsx.
   usa: {
-    title: "Custom Apparel Manufacturer for US Brands | OSD", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for US brands, with paid samples and quote-confirmed shipping.",
+    title: "Clothing Manufacturer for US Brands, MOQ 30 | OSD Apparels",
+    description: "Private-label clothing for US brands from OSD Apparels' own factory in Pakistan. MOQ 30 per style, US label support, duty confirmed in every quote.",
     related: ["uk", "canada", "australia"],
-    faqs: [
-      ["Which products can OSD manufacture for the US market?", "OSD manufactures the catalogue’s knitted and woven apparel categories at its Faisalabad facility. Share the product brief, quantity and delivery address for review."],
-      ["What must a US textile label include?", "FTC guidance says most covered textile and wool products need fibre content, country of origin and the responsible business identity; apparel also needs care instructions."],
-      ["Who issues a Children’s Product Certificate?", "For an imported children’s product, the US importer is responsible for issuing the CPC based on applicable third-party testing. Confirm the product-specific requirements with your compliance adviser."],
-      ["Can US size charts be followed?", "Yes. Provide the measurement chart, grading and fit references you use; the approved sample is the production reference."],
-      ["Who acts as importer of record?", "The buyer should confirm the importer of record and broker before dispatch. OSD does not assume that role in website copy."],
-      ["Can tariff changes affect the quote?", "Yes. Duty depends on classification, origin and measures in force at entry. Confirm the current rate with your broker before finalising a landed-cost plan."],
-      ["What documents help customs clearance?", "Your broker normally needs accurate commercial and transport documents. We confirm the documents required for the agreed shipping arrangement in the quotation."],
-      ["Can I ship to a US forwarder?", "Yes, where agreed. Provide the full forwarder address, receiving rules and the buyer’s import arrangements in the inquiry."],
-      ["How is US label artwork approved?", "Provide approved artwork and required wording before sampling so label placement can be reviewed with the garment specification."],
-      ["Can extended-size grading be included?", "Yes. Supply your own approved grading and measurements; no generic US conversion is assumed."],
-      ["How are warehouse cartons specified?", "Share carton marks, barcode, packing ratio and receiving instructions as part of the quotation brief."],
-      ["What does country-of-origin wording reflect?", "Country-of-origin wording must reflect the manufacturing facts. OSD garments are manufactured in Faisalabad, Pakistan."],
-      ...common.ordering,
-    ],
+    reviewedOn: "19 December 2026",
   },
+  // Page text is in market-deep-content.jsx.
   uk: {
-    title: "Custom Apparel Manufacturer for UK Brands | OSD", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for UK brands, with paid samples and quote-confirmed shipping.", related: ["europe", "usa", "france"],
-    faqs: [
-      ["What textile information is required in Great Britain?", "GOV.UK says textile labels must show fibre content, including fur and other animal parts where applicable. Confirm the final label with the responsible UK business."],
-      ["How does UK delivery differ from EU delivery?", "The UK has its own customs and import process. Confirm whether the destination is Great Britain or Northern Ireland before shipping is quoted."],
-      ["Can Pakistan goods use the DCTS?", "Pakistan appears in the Enhanced Preferences tier. Preference depends on the commodity code, origin rules and evidence; it is not a blanket duty-free promise."],
-      ["What evidence supports a DCTS claim?", "The UK’s DCTS guidance says claims depend on applicable origin rules and proof. The importer and broker should verify the current documentation for the goods."],
-      ["Does the buyer need an EORI number?", "The responsible UK importer should confirm registration and customs requirements with its broker before dispatch."],
-      ["Is import VAT included automatically?", "No. Import VAT and any other charges must be confirmed in the quotation and with the buyer’s broker."],
-      ["How should UK size labels be set?", "Use the size system and grading your brand sells. Provide the approved chart rather than relying on a conversion."],
-      ["Are children’s drawcord requirements relevant?", "They can be. Confirm the product, age range and applicable safety requirements with the responsible importer or compliance adviser."],
-      ["Can goods go to Northern Ireland?", "Possibly, but the delivery and import path needs separate confirmation before quotation."],
-      ["How are UK warehouse instructions handled?", "Include postcode, delivery appointment, carton mark and packing rules in the order brief."],
-      ["Can a UK brand supply label wording?", "Yes. Supply approved fibre, care, brand and packaging artwork before sample approval."],
-      ["What is the Pakistan–UK time difference?", "Pakistan is generally four hours ahead during UK summer time and five hours ahead during UK standard time."],
-      ...common.ordering,
-    ],
+    title: "Clothing Manufacturer for UK Brands, MOQ 30 | OSD Apparels",
+    description: "Private-label clothing and uniforms for UK brands from OSD Apparels' own factory in Pakistan. MOQ 30 per style, DCTS duty position in every quote.",
+    related: ["europe", "usa", "france"],
+    reviewedOn: "19 December 2026",
   },
   europe: {
     title: "Custom Apparel Manufacturer for Europe | OSD", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for European buyers, with paid samples and quote-confirmed shipping.", related: ["germany", "france", "italy"],
@@ -129,7 +111,7 @@ const entries = {
       ["Can OSD answer LkSG supplier questionnaires?", "Yes. We share factory information and answer due-diligence questionnaires as part of onboarding. We do not claim third-party social-audit certification on this site."],
       ["Does GSP+ mean duty-free import into Germany?", "Not automatically. GSP+ preference depends on Pakistan's eligibility, which is being renewed from 2027, on the product's tariff line and on valid proof of origin. The duty position is confirmed in each quote with your broker."],
       ["What labelling do garments for German consumers need?", "Fibre composition under EU Regulation 1007/2011, in German for products sold to consumers in Germany, plus care labels as you specify. Provide approved artwork before the sample is made."],
-      ["How long does delivery to Germany take?", "Sea freight from Karachi to Hamburg or Bremerhaven typically takes about 5 to 7 weeks port to port; air freight takes a few days door to door. Transit is confirmed in each quote."],
+      ["How long does delivery to Germany take?", "Sea freight from Karachi to Hamburg or Bremerhaven typically takes about 3 to 6 weeks depending on carrier and route; air freight takes a few days door to door. Transit is confirmed in each quote."],
       ["Are GOTS or OEKO-TEX certified materials available?", "State the certification your order needs in the quote request. Our certifications page explains the documentation we can provide."],
       ...common.ordering,
     ],
@@ -209,8 +191,8 @@ const entries = {
 };
 
 export const marketContent = Object.fromEntries(Object.entries(entries).map(([slug, entry]) => [slug, {
+  reviewedOn: "12 November 2026",
   ...entry,
   sources: sources[slug],
-  reviewedOn: "12 November 2026",
   note: common.standardNote,
 }]));

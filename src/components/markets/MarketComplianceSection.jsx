@@ -62,8 +62,7 @@ const content = {
         title: "Shipping to Germany",
         body: (
           <p>
-            Sea freight from Karachi to Hamburg or Bremerhaven typically takes about 5 to 7 weeks port to port, depending
-            on carrier and route. Air freight takes a few days door to door. The exact transit time and the agreed term
+            Sea freight from Karachi to Hamburg or Bremerhaven typically takes about 3 to 6 weeks depending on carrier and route. Air freight takes a few days door to door. The exact transit time and the agreed term
             are confirmed in each quote; see our guide to{" "}
             <Link href="/blog/fob-vs-cif-vs-ddp-shipping-terms">FOB, CIF and DDP shipping terms</Link>.
           </p>
