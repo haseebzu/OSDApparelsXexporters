@@ -21,7 +21,17 @@ export const categories = [
     "black-cropped-zip-polo-shirt.jpg": "Black cropped polo shirt with zip placket",
     "cream-polo-brown-collar-embroidery.jpg": "Cream polo shirt with brown contrast collar, raglan piping and chest embroidery",
   }, styles: "Pique, rugby, fashion and uniform polo directions", details: "collars, plackets, cuffs, stripe details, embroidery and button choices" },
-  { slug: "t-shirts", title: "T-Shirts", folder: "T-shirts", images: ["Washed T-shirt.png", "Silence Graphical t-shirt.png", "Prosche lover Graphical t-shirt.png", "lover Graphical t-shirt.png", "Halloween Specail graphicl t-shirt.png", "Halloween graphical T-shirt.png", "Glow T-shirt.png", "Car lover graphical T-shirt.png", "Car love Graphical t-shit.png"], styles: "Crew, V-neck, long sleeve, oversized, boxy, cropped and graphic tee directions", details: "neckline, sleeve, fit, construction, artwork placement and finish" },
+  { slug: "t-shirts", title: "T-Shirts", folder: "T-shirts", images: ["acid-wash-black-tshirt-slogan-print.jpg", "white-tshirt-red-spider-front-back-print.jpg", "white-tshirt-car-slogan-back-print.jpg", "burgundy-oversized-tshirt-collage-print.jpg", "black-tshirt-white-spike-shoulder-print.jpg", "black-oversized-tshirt-chrome-shoulder-print.jpg", "black-tshirt-pink-glow-print.jpg", "white-oversized-tshirt-sports-car-back-print.jpg", "black-tshirt-motorsport-graphic-print.jpg"], imageAlts: {
+    "acid-wash-black-tshirt-slogan-print.jpg": "Acid-washed black t-shirt front and back with white slogan print",
+    "white-tshirt-red-spider-front-back-print.jpg": "White t-shirt front and back with red spider graphic and sleeve print",
+    "white-tshirt-car-slogan-back-print.jpg": "White t-shirt with black slogan and car graphic back print",
+    "burgundy-oversized-tshirt-collage-print.jpg": "Burgundy oversized t-shirt with newspaper collage back print",
+    "black-tshirt-white-spike-shoulder-print.jpg": "Black t-shirt with white spike graphic printed over the shoulders and sleeves",
+    "black-oversized-tshirt-chrome-shoulder-print.jpg": "Black oversized t-shirt with grey chrome-style shoulder print",
+    "black-tshirt-pink-glow-print.jpg": "Black t-shirt with pink blurred glow-effect front print",
+    "white-oversized-tshirt-sports-car-back-print.jpg": "White oversized t-shirt with sports car graphic back print",
+    "black-tshirt-motorsport-graphic-print.jpg": "Black t-shirt with red motorsport-style front print",
+  }, styles: "Crew, V-neck, long sleeve, oversized, boxy, cropped and graphic tee directions", details: "neckline, sleeve, fit, construction, artwork placement and finish" },
   { slug: "sweatshirts", title: "Sweatshirts", folder: "Sweatshirts", images: ["cream-quarter-zip-sweatshirt.jpg", "beige-crewneck-sweatshirt-tile-graphic-print.jpg", "black-panelled-crewneck-sweatshirt.jpg", "grey-quarter-zip-sweatshirt-collar.jpg", "black-crewneck-sweatshirt-tile-graphic-print.jpg", "cream-crewneck-sweatshirt-mountain-print.jpg", "brown-crewneck-sweatshirt-arch-letter-print.jpg", "burgundy-quarter-zip-sweatshirt.jpg"], imageAlts: {
     "cream-quarter-zip-sweatshirt.jpg": "Cream quarter-zip sweatshirt with metal zip and drop shoulders",
     "beige-crewneck-sweatshirt-tile-graphic-print.jpg": "Beige crewneck sweatshirt with white tile graphic print",
