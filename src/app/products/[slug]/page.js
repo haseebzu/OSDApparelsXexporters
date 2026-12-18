@@ -14,6 +14,11 @@ const categoryMetadata = {
     description:
       "Custom polo shirts from OSD Apparels' own factory in Faisalabad: pique, jersey or performance fabric, embroidered logos, MOQ 30 per style. Free quote.",
   },
+  sweatshirts: {
+    title: "Sweatshirt Manufacturer & Exporter Pakistan | OSD Apparels",
+    description:
+      "Custom crewneck, quarter-zip and oversized sweatshirts from OSD Apparels' own factory in Faisalabad. Fleece 240–450 GSM, MOQ 30 per style. Free quote.",
+  },
   "premium-womenswear": {
     description:
       "Premium womenswear manufacturing in Pakistan: cotton dresses, tops, trousers and skirts for private label brands. Share your specs and get a quote.",

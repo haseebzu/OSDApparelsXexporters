@@ -53,7 +53,7 @@ export const defaultBlogRelatedLinks = blogLinks("/products/t-shirts", "T-shirt 
 export const relatedLinksByProduct = {
   hoodies: productLinks(["custom-hoodie-manufacturing-guide", "understanding-moq-clothing-manufacturing", "fob-vs-cif-vs-ddp-shipping-terms", "fabric-gsm-guide-tshirts-hoodies-sportswear", "private-label-streetwear-brand-launch"]),
   "t-shirts": productLinks(["faisalabad-cotton-tshirts-high-demand", "fabric-gsm-guide-tshirts-hoodies-sportswear", "screen-print-vs-dtg-vs-sublimation"]),
-  sweatshirts: productLinks(["custom-hoodie-manufacturing-guide", "fabric-gsm-guide-tshirts-hoodies-sportswear", "private-label-streetwear-brand-launch"]),
+  sweatshirts: productLinks(["custom-hoodie-manufacturing-guide", "fabric-gsm-guide-tshirts-hoodies-sportswear", "private-label-streetwear-brand-launch", "understanding-moq-clothing-manufacturing", "fob-vs-cif-vs-ddp-shipping-terms"]),
   "polo-shirts": productLinks(["workwear-uniform-manufacturing-guide", "embroidery-vs-screen-printing-corporate-uniforms", "oem-vs-odm-vs-private-label-apparel", "understanding-moq-clothing-manufacturing", "fob-vs-cif-vs-ddp-shipping-terms"]),
   denim: productLinks(["denim-manufacturing-101-pakistan", "aql-inspection-standards-explained", "pakistan-vs-bangladesh-vs-china-apparel-sourcing"]),
   jackets: productLinks(["fob-vs-cif-vs-ddp-shipping-terms", "questions-to-ask-clothing-supplier", "mistakes-sourcing-clothing-overseas"]),
