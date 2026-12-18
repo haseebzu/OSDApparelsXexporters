@@ -107,17 +107,19 @@ function AccentWord({ word }) {
   );
 }
 
-function HeroHeadline({ state, priority = false }) {
+function HeroHeadline({ state, priority = false, showImage = true }) {
   const isLongDisplay = state.display.length > 18;
+  // Only the first state is the page heading; the others are the same slide in another wording.
+  const Display = priority ? "h1" : "p";
 
   return (
     <div className="hero-cutout__state">
       <div className="hero-cutout__headline-stack">
         <div className="hero-cutout__copy">
           <p className="hero-cutout__topline">{state.topline}</p>
-          <h1 className={`hero-cutout__display hero-cutout__display--${state.id}${isLongDisplay ? " hero-cutout__display--long" : ""}`}>
+          <Display className={`hero-cutout__display hero-cutout__display--${state.id}${isLongDisplay ? " hero-cutout__display--long" : ""}`}>
             <AccentWord word={state.display} />
-          </h1>
+          </Display>
           <div className="hero-cutout__mobile-intro">
             <p className="hero-cutout__mobile-value">
               Private-label clothing for brands in the USA, UK, Europe, Canada and Australia. Minimum {MOQ} pieces per style.
@@ -129,16 +131,21 @@ function HeroHeadline({ state, priority = false }) {
         </div>
 
         <div className="hero-cutout__visual" aria-hidden="true">
-          <Image
-            src={state.image}
-            alt=""
-            width={1220}
-            height={1440}
-            priority={priority}
-            fetchPriority={priority ? "high" : undefined}
-            sizes="(max-width: 960px) 42vw, 26vw"
-            className="hero-cutout__visual-image hero-cutout__visual-image--focal"
-          />
+          {showImage ? (
+            <Image
+              src={state.image}
+              alt=""
+              width={1220}
+              height={1440}
+              priority={priority}
+              fetchPriority={priority ? "high" : undefined}
+              sizes="(max-width: 960px) 42vw, 26vw"
+              className="hero-cutout__visual-image hero-cutout__visual-image--focal"
+            />
+          ) : (
+            // Same box as the image, so the slide keeps its size until the image is loaded.
+            <span className="hero-cutout__visual-image hero-cutout__visual-image--focal hero-cutout__visual-placeholder" />
+          )}
         </div>
       </div>
     </div>
@@ -184,6 +191,7 @@ export function HeroSlider() {
   const [showLoader, setShowLoader] = useState(false);
   const [isDesktop, setIsDesktop] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
+  const [loadAllImages, setLoadAllImages] = useState(false);
   const rootRef = useRef(null);
   const pinRef = useRef(null);
   const prefersReducedMotion = shouldReduceMotion;
@@ -211,6 +219,17 @@ export function HeroSlider() {
     });
 
     return () => window.cancelAnimationFrame(frameId);
+  }, []);
+
+  useEffect(() => {
+    // Fetch the other two slide images once the page has loaded, so they never compete with the first.
+    const start = () => {
+      if ("requestIdleCallback" in window) window.requestIdleCallback(() => setLoadAllImages(true), { timeout: 2000 });
+      else window.setTimeout(() => setLoadAllImages(true), 1000);
+    };
+    if (document.readyState === "complete") start();
+    else window.addEventListener("load", start, { once: true });
+    return () => window.removeEventListener("load", start);
   }, []);
 
   useEffect(() => {
@@ -261,19 +280,24 @@ export function HeroSlider() {
             <p className="hero-cutout__eyebrow">Apparel Manufacturing / Faisalabad, Pakistan</p>
 
             <div className="hero-cutout__stage">
+              {/* All slides share one grid cell and only fade, so the hero never changes height. */}
               <div className="hero-cutout__states">
-                <AnimatePresence initial={false} mode="sync">
-                  <motion.div
-                    key={heroStates[activeIndex].id}
-                    className="hero-cutout__state-shell"
-                    initial={{ opacity: 0, y: 14 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -10 }}
-                    transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-                  >
-                    <HeroHeadline state={heroStates[activeIndex]} priority={activeIndex === 0} />
-                  </motion.div>
-                </AnimatePresence>
+                {heroStates.map((state, index) => {
+                  const isActive = index === activeIndex;
+                  return (
+                    <motion.div
+                      key={state.id}
+                      className="hero-cutout__state-shell"
+                      initial={false}
+                      animate={{ opacity: isActive ? 1 : 0, y: isActive ? 0 : index < activeIndex ? -10 : 14 }}
+                      transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+                      aria-hidden={isActive ? undefined : true}
+                      inert={isActive ? undefined : true}
+                    >
+                      <HeroHeadline state={state} priority={index === 0} showImage={index === 0 || loadAllImages || isActive} />
+                    </motion.div>
+                  );
+                })}
               </div>
             </div>
 

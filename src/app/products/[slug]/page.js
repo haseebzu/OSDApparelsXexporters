@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { ProductCategoryPage } from "@/components/products/ProductCategoryPage";
-import { getCategory } from "@/data/catalog";
+import { categories, getCategory } from "@/data/catalog";
 import { createMetadata } from "@/lib/metadata";
 
 const categoryMetadata = {
@@ -24,6 +24,13 @@ const categoryMetadata = {
       "Premium womenswear manufacturing in Pakistan: cotton dresses, tops, trousers and skirts for private label brands. Share your specs and get a quote.",
   },
 };
+
+// Pre-render every category page at build time so it is served from the CDN cache.
+// Categories with their own route folder (hoodies, kids, mens, t-shirts) are left to those routes.
+const ownRoutes = new Set(["hoodies", "kids", "mens", "t-shirts"]);
+export function generateStaticParams() {
+  return categories.filter((category) => !ownRoutes.has(category.slug)).map((category) => ({ slug: category.slug }));
+}
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;

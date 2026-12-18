@@ -7539,3 +7539,16 @@ body {
 .deep-questions { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px 36px; margin-top: 28px; }
 .deep-questions h3 { margin: 0 0 8px; font-size: 1.12rem; }
 .deep-questions p { margin: 0; line-height: 1.6; color: #333; }
+
+/* Hero slides: stacked in one grid cell so switching slides never changes the hero's height (CLS). */
+.hero-cutout__states {
+  display: grid;
+}
+
+.hero-cutout__states > .hero-cutout__state-shell {
+  grid-area: 1 / 1;
+}
+
+.hero-cutout__visual-placeholder {
+  aspect-ratio: 1220 / 1440;
+}
