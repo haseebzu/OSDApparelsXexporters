@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Check, ChevronDown, Globe2, Search } from "lucide-react";
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { useClickOutside } from "@/hooks/useClickOutside";
+import { loadGoogleTranslate } from "@/components/layout/GoogleTranslate";
 import {
   applyGoogleLanguage,
   clearScheduledTranslateRefresh,
@@ -154,7 +155,10 @@ export function LanguageSwitcher() {
         aria-label="Open language selector"
         aria-haspopup="dialog"
         aria-expanded={open}
+        onPointerEnter={loadGoogleTranslate}
+        onFocus={loadGoogleTranslate}
         onClick={() => {
+          loadGoogleTranslate();
           setFocusedIndex(0);
           setOpen((value) => !value);
         }}
