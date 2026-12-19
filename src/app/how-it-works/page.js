@@ -6,7 +6,7 @@ import { processSteps } from "@/data/site";
 import { buildBreadcrumbSchema, createMetadata } from "@/lib/metadata";
 
 export const metadata = createMetadata({
-  title: "Private Label Clothing Manufacturing Process | OSD OEM",
+  title: "Private Label Clothing Manufacturing Process | OSD Apparels",
   path: "/how-it-works",
   description:
     "Follow the OSD Apparels private label clothing manufacturing process, from enquiry and sample approval to bulk production, quality checks, and export delivery.",

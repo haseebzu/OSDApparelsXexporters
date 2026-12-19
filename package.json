@@ -8,7 +8,8 @@
     "start": "next start --hostname localhost --port 3000",
     "lint": "eslint .",
     "verify:seo": "node scripts/verify-seo.mjs",
-    "import:blogs": "node scripts/import-blog-posts.mjs"
+    "import:blogs": "node scripts/import-blog-posts.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "keywords": [],
   "author": "",

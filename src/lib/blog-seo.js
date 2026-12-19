@@ -6,7 +6,7 @@ const articleMetadata = {
       "Explore private label clothing manufacturing in Pakistan for startups, including low MOQ flexibility, fabric selection, sampling, and export readiness.",
   },
   "coord-sets-trend-guide-2026": {
-    title: "Co-Ord Set Manufacturing: 2026 Guide | OSD",
+    title: "Co-Ord Set Manufacturing: 2026 Guide | OSD Apparels",
     description:
       "Explore co-ord set manufacturing for 2026 with OSD Apparels, covering fabric choices, fit planning, and manufacturing details for contemporary menswear brands.",
   },
@@ -116,7 +116,7 @@ const articleMetadata = {
     "description": "What is MOQ in apparel manufacturing, why does it exist, and how can startups negotiate lower minimum order quantities? Here's everything you need to know."
   },
   "questions-to-ask-clothing-supplier": {
-    "title": "10 Questions to Ask a Clothing Manufacturer | OSD",
+    "title": "10 Questions to Ask a Clothing Manufacturer | OSD Apparels",
     "description": "Avoid costly production mistakes. Here are 10 essential questions every buyer should ask a clothing manufacturer before committing to an order."
   },
   "gots-vs-oeko-tex-certification-clothing": {
@@ -124,7 +124,7 @@ const articleMetadata = {
     "description": "GOTS and OEKO-TEX are the two most requested apparel certifications — but they measure different things. Here's how to choose the right one for your brand."
   },
   "fashion-trends-2026-what-to-source": {
-    "title": "Fashion Trends 2026: Apparel Production Guide | OSD",
+    "title": "Fashion Trends 2026: Apparel Production Guide | OSD Apparels",
     "description": "The apparel trends shaping 2026, including fabrics, silhouettes, and print styles brands can consider when planning new collections."
   },
   "pakistan-vs-bangladesh-vs-china-apparel-sourcing": {

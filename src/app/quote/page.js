@@ -4,7 +4,7 @@ import { Reveal } from "@/components/shared/Reveal";
 import { buildBreadcrumbSchema, createMetadata } from "@/lib/metadata";
 
 export const metadata = createMetadata({
-  title: "Request a Custom Clothing Manufacturing Quote | OSD",
+  title: "Request a Custom Clothing Manufacturing Quote | OSD Apparels",
   description:
     "Request a quote from OSD Apparels for custom clothing and private label manufacturing in Pakistan. Share your styles, quantities, and sampling requirements.",
   path: "/quote",

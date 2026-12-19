@@ -16,9 +16,9 @@ const sources = {
     ["FTC: apparel and labelling", "https://www.ftc.gov/news-events/topics/tools-consumers/apparel-labeling"],
     ["FTC: textile and wool labelling guidance", "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts"],
     ["CPSC: Children’s Product Certificate", "https://www.cpsc.gov/FAQ/Children%E2%80%99s-Product-Certificate"],
-    ["CBP: importing into the United States", "https://www.cbp.gov/trade/basic-import-export/importing-into-the-united-states"],
+    ["CBP: basic importing and exporting", "https://www.cbp.gov/trade/basic-import-export"],
     ["CBP: marking of country of origin", "https://www.cbp.gov/trade/rulings/informed-compliance-publications/marking-country-origin-us-imports"],
-    ["CPSC: tracking labels on children’s products", "https://www.cpsc.gov/Business--Manufacturing/Business-Education/tracking-label/FAQ-Tracking-Labels-on-Childrens-Products"],
+    ["CPSC: tracking labels on children’s products", "https://www.cpsc.gov/FAQ/Tracking-Label"],
     ["Federal Register: additional duty notice, 28 July 2026", "https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm"],
   ],
   uk: [
@@ -33,7 +33,7 @@ const sources = {
     ["European Commission: GSP", "https://policy.trade.ec.europa.eu/development-and-sustainability/generalised-scheme-preferences_en"],
     ["Access2Markets", "https://trade.ec.europa.eu/access-to-markets/en/home"],
     ["EUR-Lex: textile labelling Regulation 1007/2011", "https://eur-lex.europa.eu/eli/reg/2011/1007/oj"],
-    ["EU TARIC consultation", "https://taxation-customs.ec.europa.eu/customs-4/calculation-customs-duties/customs-tariff_en"],
+    ["European Commission: Common Customs Tariff", "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct_en"],
   ],
   germany: [
     ["European Commission: GSP", "https://policy.trade.ec.europa.eu/development-and-sustainability/generalised-scheme-preferences_en"],
@@ -47,25 +47,25 @@ const sources = {
     ["Competition Bureau: textile labelling requirements", "https://competition-bureau.canada.ca/en/labelling/textile-labelling/textile-labelling-requirements"],
     ["Competition Bureau: textile labelling in a nutshell", "https://competition-bureau.canada.ca/en/labelling/textile-labelling/labelling-textile-requirements-nutshell"],
     ["CBSA: importing commercial goods", "https://www.cbsa-asfc.gc.ca/import/guide-eng.html"],
-    ["Finance Canada: customs tariff", "https://www.canada.ca/en/department-finance/services/publications/customs-tariff.html"],
+    ["CBSA: Canadian customs tariff", "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html"],
   ],
   australia: [
     ["Product Safety Australia: mandatory care labelling", "https://www.productsafety.gov.au/business/search-mandatory-standards/care-labelling-for-clothing-and-textiles-mandatory-standard"],
-    ["Australian Border Force: import requirements", "https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/how-to-import/importing-goods"],
+    ["Australian Border Force: requirements to import goods", "https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/how-to-import/requirements"],
     ["Australian Border Force: GST and other taxes", "https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/cost-of-importing-goods/gst-and-other-taxes"],
     ["Product Safety Australia: product safety standards", "https://www.productsafety.gov.au/business/search-mandatory-standards"],
   ],
   france: [
     ["European Commission: GSP", "https://policy.trade.ec.europa.eu/development-and-sustainability/generalised-scheme-preferences_en"],
     ["EUR-Lex: textile labelling Regulation 1007/2011", "https://eur-lex.europa.eu/eli/reg/2011/1007/oj"],
-    ["DGCCRF: textile labelling", "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/etiquetage-des-produits-textiles"],
+    ["DGCCRF: clothing labels (in French)", "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/letiquetage-des-vetements"],
     ["French Customs", "https://www.douane.gouv.fr/"],
   ],
   italy: [
     ["European Commission: GSP", "https://policy.trade.ec.europa.eu/development-and-sustainability/generalised-scheme-preferences_en"],
     ["EUR-Lex: textile labelling Regulation 1007/2011", "https://eur-lex.europa.eu/eli/reg/2011/1007/oj"],
     ["Agenzia delle Dogane e dei Monopoli", "https://www.adm.gov.it/portale/"],
-    ["Camera di Commercio: product labelling", "https://www.to.camcom.it/etichettatura-e-sicurezza-prodotti"],
+    ["MIMIT: textiles and fashion (in Italian)", "https://www.mimit.gov.it/it/impresa/competitivita-e-nuove-imprese/tessile-e-abbigliamento"],
   ],
 };
 
@@ -85,7 +85,7 @@ const entries = {
     reviewedOn: "19 December 2026",
   },
   europe: {
-    title: "Custom Apparel Manufacturer for Europe | OSD", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for European buyers, with paid samples and quote-confirmed shipping.", related: ["germany", "france", "italy"],
+    title: "Custom Apparel Manufacturer for Europe | OSD Apparels", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for European buyers, with paid samples and quote-confirmed shipping.", related: ["germany", "france", "italy"],
     faqs: [
       ["What textile labelling rule applies in the EU?", "EU Regulation 1007/2011 sets textile fibre-name and fibre-composition labelling rules. The responsible importer should confirm the final country-language and product requirements."],
       ["Can one delivery plan cover every European destination?", "No. Tell us the actual destination country. EU and non-EU destinations such as the UK, Switzerland and Norway need different customs assessment."],
@@ -117,7 +117,7 @@ const entries = {
     ],
   },
   canada: {
-    title: "Custom Apparel Manufacturer for Canada | OSD", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for Canadian brands, with paid samples and quote-confirmed shipping.", related: ["usa", "uk", "france"],
+    title: "Custom Apparel Manufacturer for Canada | OSD Apparels", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for Canadian brands, with paid samples and quote-confirmed shipping.", related: ["usa", "uk", "france"],
     faqs: [
       ["What does a Canadian textile label need?", "Competition Bureau guidance requires fibre content and dealer identity. Generic fibre names and fibre-content information must be in English and French, subject to the rules."],
       ["Can a CA number replace a dealer address?", "A Canadian dealer may use a CA Identification Number in place of its name and address; eligibility and responsibility rest with that Canadian dealer."],
@@ -135,7 +135,7 @@ const entries = {
     ],
   },
   australia: {
-    title: "Custom Apparel Manufacturer for Australia | OSD", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for Australian brands, with paid samples and quote-confirmed shipping.", related: ["uk", "usa", "canada"],
+    title: "Custom Apparel Manufacturer for Australia | OSD Apparels", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for Australian brands, with paid samples and quote-confirmed shipping.", related: ["uk", "usa", "canada"],
     faqs: [
       ["Is care labelling mandatory for Australian clothing?", "For products covered by the Consumer Goods (Care Labelling) Information Standard 2023, care instructions are mandatory. Product Safety Australia allows written English instructions, international symbols, or both."],
       ["Is fibre content nationally mandatory in Australia?", "There is no national mandatory fibre-content standard for clothing. If fibre content is stated, it must be accurate; country-of-origin claims must also be truthful."],
@@ -153,7 +153,7 @@ const entries = {
     ],
   },
   france: {
-    title: "Custom Apparel Manufacturer for France | OSD", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for French brands, with paid samples and quote-confirmed shipping.", related: ["europe", "italy", "uk"],
+    title: "Custom Apparel Manufacturer for France | OSD Apparels", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for French brands, with paid samples and quote-confirmed shipping.", related: ["europe", "italy", "uk"],
     faqs: [
       ["What textile information should a French buyer provide?", "Provide buyer-approved French fibre-composition and consumer-information artwork. EU Regulation 1007/2011 applies to textile composition; the responsible importer should confirm all local duties."],
       ["Are French-language labels required?", "French-market consumer information can require French. The buyer should supply final approved wording and confirm the exact product obligations."],
@@ -171,7 +171,7 @@ const entries = {
     ],
   },
   italy: {
-    title: "Custom Apparel Manufacturer for Italy | OSD", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for Italian brands, with paid samples and quote-confirmed shipping.", related: ["europe", "france", "uk"],
+    title: "Custom Apparel Manufacturer for Italy | OSD Apparels", description: "Custom knitted and woven apparel manufacturing in Faisalabad, Pakistan for Italian brands, with paid samples and quote-confirmed shipping.", related: ["europe", "france", "uk"],
     faqs: [
       ["What textile label information should an Italian buyer provide?", "Provide buyer-approved Italian fibre-composition and consumer-information artwork. EU Regulation 1007/2011 governs textile composition; confirm local requirements with the importer."],
       ["Can an OSD garment be labelled Made in Italy?", "No. Country-of-origin wording must be truthful. Garments manufactured by OSD are made in Faisalabad, Pakistan."],
