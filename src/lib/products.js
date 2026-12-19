@@ -13,13 +13,13 @@ export const categoryImageMap = {
   "mens-loungewear": "/images/men Loungewear.jpg",
   "kids-tshirts": "/images/kids t shirt.jpg",
   "kids-shirts": "/images/kids shirt.jpg",
-  "kids-trousers": "/images/kids trouser.png",
+  "kids-trousers": "/images/kids-chino-trousers.jpg",
   "kids-hoodies": "/images/kids hoodies.jpg",
   "kids-jackets": "/images/kids jackets.jpg",
   "kids-coords": "/images/kids co-ord sets.jpg",
-  "kids-activewear": "/images/kids gym wear.png",
-  "kids-swimwear": "/images/Kids.png",
-  "kids-school-uniform": "/images/kids school uniform.png",
+  "kids-activewear": "/images/kids-activewear-set.jpg",
+  "kids-swimwear": "/images/kids-clothing-collection.jpg",
+  "kids-school-uniform": "/images/kids-school-uniform.jpg",
   "kids-pyjamas": "/images/kids pajamas.jpg",
 };
 
