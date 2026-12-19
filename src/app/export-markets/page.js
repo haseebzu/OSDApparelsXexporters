@@ -5,7 +5,7 @@ import { createMetadata } from "@/lib/metadata";
 import { requireVisibleDraftPage } from "@/lib/draft-pages";
 
 export const metadata = createMetadata({
-  title: "Export Markets for Apparel Brands | OSD",
+  title: "Export Markets for Apparel Brands | OSD Apparels",
   description: "Local draft for UK, US, EU, Australian and Canadian apparel buyers pending OSD commercial confirmation.",
   path: "/export-markets",
   noIndex: true,
