@@ -8,14 +8,17 @@ import { buildBreadcrumbSchema, createMetadata } from "@/lib/metadata";
 import { buildProductCategorySchema } from "@/lib/product-schema";
 import { MOQ_STANDARD_TEXT } from "@/lib/site-config";
 import { relatedLinksByProduct } from "@/lib/related-links";
+import { ProductDeepFactoryAndSteps, ProductDeepIntro, ProductDeepQuestions, ProductDeepSafety, ProductDeepSpecs } from "@/components/products/ProductDeepSections";
+import { productDeepContent } from "@/data/product-deep-content";
 import { ProductPlanningResources } from "@/components/products/ProductPlanningResources";
 
 const familySlug = "kids";
+const deep = productDeepContent.kids;
 
 export const metadata = createMetadata({
-  title: "Kidswear Manufacturer Pakistan | OSD Apparels",
+  title: "Kids Clothes Manufacturer Pakistan, MOQ 30 | OSD Apparels",
   description:
-    "Explore custom kidswear manufacturing at OSD Apparels in Pakistan, from t-shirts and hoodies to school uniforms, activewear, and matching co-ord sets.",
+    "Custom kidswear, babywear and school uniforms, newborn to 16 years, from OSD Apparels' own factory in Faisalabad. MOQ 30 per style. Get a free quote.",
   path: "/products/kids",
   keywords: [
     "kids clothing manufacturer Pakistan",
@@ -41,10 +44,11 @@ export default function KidsProductsPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema).replace(/</g, "\\u003c") }} />
       <PageHero
         eyebrow="Kids Catalog"
-        title="Kidswear categories from a kids clothing manufacturer in Pakistan."
-        text={family.description}
+        title={deep.heroTitle}
+        text={deep.heroText}
         highlights={["Uniform Programs", "Comfort Fabrics", "Consistent Grading"]}
       />
+      <ProductDeepIntro content={deep} />
 
       <section className="section">
         <div className="container">
@@ -64,7 +68,7 @@ export default function KidsProductsPage() {
                   <div className={`product-card__visual product-card__visual--${i % 3}`}>
                     <Image
                       src={image}
-                      alt={image === "/images/Kids.png"
+                      alt={image === "/images/kids-clothing-collection.jpg"
                         ? "Four children wearing short-sleeved shirts with trousers or shorts"
                         : `Kids ${cat.title.replace(/^Kids /, "")} from the OSD Apparels clothing collection`}
                       fill
@@ -86,6 +90,10 @@ export default function KidsProductsPage() {
           </div>
         </div>
       </section>
+      <ProductDeepSpecs content={deep} />
+      <ProductDeepSafety content={deep} />
+      <ProductDeepFactoryAndSteps content={deep} />
+      <ProductDeepQuestions content={deep} />
       <ProductPlanningResources guides={relatedLinks.guides} actions={relatedLinks.actions} />
     </>
   );

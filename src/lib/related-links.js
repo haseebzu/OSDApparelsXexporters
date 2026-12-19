@@ -64,7 +64,7 @@ export const relatedLinksByProduct = {
   caps: productLinks(["embroidery-vs-screen-printing-corporate-uniforms", "questions-to-ask-clothing-supplier"]),
   "basic-essentials": productLinks(["low-moq-clothing-manufacturer-startups", "understanding-moq-clothing-manufacturing", "mistakes-sourcing-clothing-overseas"]),
   mens: productLinks(["source-mens-apparel-pakistan-2026-guide", "fashion-trends-2026-what-to-source", "pakistan-vs-bangladesh-vs-china-apparel-sourcing"]),
-  kids: productLinks(["kids-clothing-manufacturing-guide", "apparel-quality-inspection-stages"]),
+  kids: productLinks(["kids-clothing-manufacturing-guide", "apparel-quality-inspection-stages", "fabric-gsm-guide-tshirts-hoodies-sportswear", "understanding-moq-clothing-manufacturing", "fob-vs-cif-vs-ddp-shipping-terms"]),
 };
 
 export const defaultProductRelatedLinks = productLinks(["start-private-label-clothing-brand-2026", "understanding-moq-clothing-manufacturing"]);

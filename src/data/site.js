@@ -337,7 +337,7 @@ const kidsCategories = [
   {
     slug: "swimwear",
     title: "Kids Swimwear",
-    description: "Swim shorts, rash guards, and UV-protective sets for summer-focused programs.",
+    description: "Swim shorts, rash guards and matching sets for summer ranges.",
     fabrics: ["Poly Spandex", "UV Fabric", "Quick Dry"],
   },
   {
